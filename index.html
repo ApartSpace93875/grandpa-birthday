@@ -1,0 +1,4555 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>爷爷，生日快乐！｜2027.01.07</title>
+  <meta name="description" content="2027 年 1 月 7 日，爷爷的专属生日局。摸一张好牌、点一根好烟、吹一回蜡烛——愿爷爷福寿安康，天天开心。">
+  <meta name="theme-color" content="#0b332a">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="爷爷，生日快乐！｜2027.01.07">
+  <meta property="og:description" content="一桌好牌、一根好烟、一屋子的爱。爷爷，今天您是主角。">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="爷爷，生日快乐！｜2027.01.07">
+  <meta name="twitter:description" content="一桌好牌、一根好烟、一屋子的爱。爷爷，今天您是主角。">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%239d2b22'/%3E%3Crect x='4' y='4' width='56' height='56' rx='11' fill='none' stroke='%23f3d58f' stroke-opacity='.7'/%3E%3Ctext x='32' y='47' text-anchor='middle' font-size='42' font-family='KaiTi,STKaiti,serif' font-weight='700' fill='%23f9e5b7'%3E%E5%AF%BF%3C/text%3E%3C/svg%3E">
+  <script>document.documentElement.classList.add('js');</script>
+  <style>
+/* =========================================================
+   爷爷的快乐局 · 2027.01.07
+   A handcrafted single-page birthday card.
+   No external fonts, images, libraries, or network requests.
+   ========================================================= */
+
+:root {
+  --paper: #f3e8d3;
+  --paper-light: #fbf5e8;
+  --paper-deep: #e6d6b9;
+  --cream: #f8eedb;
+  --ink: #241b14;
+  --ink-soft: #625443;
+  --ink-faint: #877862;
+  --green-950: #07251f;
+  --green-900: #0b332a;
+  --green-800: #104536;
+  --green-700: #1a5b48;
+  --red-800: #7d201b;
+  --red-700: #952921;
+  --red-600: #ad352a;
+  --gold-200: #f8e4b6;
+  --gold-300: #efd08a;
+  --gold-400: #ddb25e;
+  --gold-500: #bf8c37;
+  --line: rgba(48, 36, 23, 0.14);
+  --wrap: min(1180px, calc(100vw - 48px));
+  --shadow-soft: 0 28px 70px rgba(21, 40, 32, 0.14);
+  --font-display: "STKaiti", "KaiTi", "Kaiti SC", "Kaiti TC", "Noto Serif SC", "Songti SC", "SimSun", serif;
+  --font-body: "Noto Serif SC", "Songti SC", "STSong", "SimSun", "Times New Roman", serif;
+  --font-num: Georgia, "Times New Roman", serif;
+  --font-hand: "STKaiti", "KaiTi", "Kaiti SC", "Kaiti TC", "Noto Serif SC", "Songti SC", serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 300px;
+  overflow-x: clip;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* A whisper of paper grain over the whole card. */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 400;
+  pointer-events: none;
+  opacity: 0.08;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.78' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.72'/%3E%3C/svg%3E");
+}
+
+::selection {
+  background: var(--red-600);
+  color: #fff4de;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+}
+
+img,
+svg {
+  display: block;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+:focus-visible {
+  outline: 3px solid var(--red-600);
+  outline-offset: 4px;
+  border-radius: 6px;
+}
+
+.hero :focus-visible,
+.section--wish :focus-visible,
+.site-footer :focus-visible {
+  outline-color: var(--gold-300);
+}
+
+.skip-link {
+  position: fixed;
+  left: 16px;
+  top: -120px;
+  z-index: 500;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: var(--paper-light);
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 16px;
+}
+
+.wrap {
+  width: var(--wrap);
+  margin-inline: auto;
+}
+
+.btn {
+  appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 52px;
+  padding: 14px 25px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: 0.1em;
+  text-align: center;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: transform 0.25s ease, background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn:disabled {
+  cursor: wait;
+  opacity: 0.68;
+  transform: none;
+}
+
+.btn--gold {
+  background: linear-gradient(180deg, #f8dfa3 0%, #eac271 55%, #dfac51 100%);
+  border-color: rgba(255, 241, 203, 0.65);
+  color: #1e352b;
+  box-shadow: 0 6px 0 #9c6d29, 0 16px 28px rgba(40, 21, 6, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.btn--gold:hover {
+  background: linear-gradient(180deg, #ffe8b4 0%, #f0ca7c 55%, #e4b258 100%);
+  box-shadow: 0 8px 0 #9c6d29, 0 20px 34px rgba(40, 21, 6, 0.26), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+.btn--gold:active {
+  box-shadow: 0 3px 0 #9c6d29, 0 8px 16px rgba(40, 21, 6, 0.2);
+}
+
+.btn--ghost {
+  background: rgba(255, 249, 235, 0.04);
+  border-color: rgba(248, 226, 182, 0.42);
+  color: var(--cream);
+  box-shadow: none;
+}
+
+.btn--ghost:hover {
+  background: rgba(255, 249, 235, 0.11);
+  border-color: rgba(248, 226, 182, 0.75);
+  box-shadow: none;
+}
+
+.btn--ghost[aria-pressed="true"] {
+  background: rgba(248, 226, 182, 0.16);
+  border-color: var(--gold-300);
+}
+
+/* =========================================================
+   Navigation
+   ========================================================= */
+
+.site-nav {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 120;
+  color: var(--cream);
+  transition: background-color 0.35s ease, box-shadow 0.35s ease, backdrop-filter 0.35s ease;
+}
+
+.site-nav.is-scrolled {
+  background: rgba(7, 36, 30, 0.9);
+  box-shadow: 0 1px 0 rgba(240, 208, 138, 0.16), 0 14px 36px rgba(3, 20, 16, 0.22);
+  -webkit-backdrop-filter: blur(16px) saturate(1.15);
+  backdrop-filter: blur(16px) saturate(1.15);
+}
+
+.site-nav__inner {
+  width: var(--wrap);
+  height: 76px;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.brand__seal {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background: linear-gradient(145deg, #be4437, #91261f);
+  box-shadow: inset 0 0 0 1px rgba(255, 229, 179, 0.68), inset 0 0 0 3px rgba(105, 23, 17, 0.28), 0 6px 16px rgba(0, 0, 0, 0.22);
+  color: #f8e5bc;
+  font-family: var(--font-display);
+  font-size: 25px;
+  font-weight: 700;
+  line-height: 1;
+  transform: rotate(-3deg);
+}
+
+.brand__text {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  line-height: 1.25;
+}
+
+.brand__text strong {
+  font-family: var(--font-display);
+  font-size: 19px;
+  letter-spacing: 0.1em;
+}
+
+.brand__text small {
+  color: var(--gold-300);
+  font-size: 10px;
+  letter-spacing: 0.2em;
+}
+
+.nav__links {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 3vw, 40px);
+  margin-left: auto;
+}
+
+.nav__link {
+  position: relative;
+  padding: 8px 0;
+  color: rgba(250, 239, 217, 0.8);
+  font-size: 14px;
+  letter-spacing: 0.2em;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.nav__link::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  right: 50%;
+  bottom: 0;
+  height: 1px;
+  background: var(--gold-300);
+  transition: left 0.25s ease, right 0.25s ease;
+}
+
+.nav__link:hover {
+  color: #fff3d8;
+}
+
+.nav__link:hover::after {
+  left: 0;
+  right: 0;
+}
+
+.nav__sound {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  flex-shrink: 0;
+  min-height: 40px;
+  padding: 8px 16px;
+  border: 1px solid rgba(241, 208, 139, 0.38);
+  border-radius: 999px;
+  background: rgba(7, 36, 30, 0.25);
+  color: var(--cream);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+  transition: background-color 0.25s ease, border-color 0.25s ease;
+}
+
+.nav__sound:hover,
+.nav__sound[aria-pressed="true"] {
+  background: rgba(241, 208, 139, 0.14);
+  border-color: rgba(241, 208, 139, 0.8);
+}
+
+.sound-bars {
+  width: 15px;
+  height: 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+}
+
+.sound-bars i {
+  display: block;
+  width: 2px;
+  height: 5px;
+  border-radius: 2px;
+  background: var(--gold-300);
+  transition: height 0.25s ease;
+}
+
+.sound-bars i:nth-child(2) {
+  height: 10px;
+}
+
+.sound-bars i:nth-child(3) {
+  height: 7px;
+}
+
+[aria-pressed="true"] .sound-bars i {
+  animation: soundBar 0.75s ease-in-out infinite alternate;
+}
+
+[aria-pressed="true"] .sound-bars i:nth-child(2) {
+  animation-delay: -0.35s;
+}
+
+[aria-pressed="true"] .sound-bars i:nth-child(3) {
+  animation-delay: -0.55s;
+}
+
+@keyframes soundBar {
+  from { height: 4px; }
+  to { height: 14px; }
+}
+
+/* =========================================================
+   Hero
+   ========================================================= */
+
+.hero {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: 100svh;
+  padding: 126px 0 92px;
+  overflow: hidden;
+  color: var(--cream);
+  background:
+    radial-gradient(ellipse 55% 70% at 78% 45%, rgba(35, 114, 88, 0.6), transparent 62%),
+    radial-gradient(ellipse 50% 50% at 6% 95%, rgba(164, 50, 39, 0.3), transparent 65%),
+    linear-gradient(150deg, #0a2d26 0%, #0e3c31 48%, #08271f 100%);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 22px;
+  z-index: -1;
+  border: 1px solid rgba(241, 208, 139, 0.2);
+  border-radius: 8px;
+  pointer-events: none;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  background-image:
+    radial-gradient(rgba(248, 228, 182, 0.22) 1px, transparent 1.3px),
+    linear-gradient(115deg, transparent 0 82%, rgba(248, 228, 182, 0.04) 82% 82.2%, transparent 82.2%);
+  background-size: 26px 26px, 100% 100%;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.85), transparent 82%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.85), transparent 82%);
+  pointer-events: none;
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(370px, 0.92fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 78px);
+}
+
+.hero__copy {
+  position: relative;
+  z-index: 2;
+}
+
+.hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+  margin-bottom: clamp(22px, 3vw, 34px);
+  color: var(--gold-300);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+}
+
+.hero__eyebrow::before,
+.hero__eyebrow::after {
+  content: "";
+  display: block;
+  width: 28px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.65;
+}
+
+.hero h1 {
+  margin: 0 0 clamp(24px, 3vw, 34px);
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.hero__hello {
+  display: block;
+  margin-bottom: 13px;
+  color: rgba(249, 236, 212, 0.7);
+  font-family: var(--font-body);
+  font-size: clamp(16px, 1.65vw, 22px);
+  font-weight: 500;
+  letter-spacing: 0.18em;
+}
+
+.hero__name {
+  display: block;
+  color: #fbf0d9;
+  font-size: clamp(92px, 11.2vw, 170px);
+  line-height: 0.92;
+  letter-spacing: -0.035em;
+  text-shadow: 0 7px 0 rgba(0, 0, 0, 0.16), 0 24px 44px rgba(0, 0, 0, 0.24);
+}
+
+.hero__wish {
+  display: block;
+  width: fit-content;
+  margin-top: 10px;
+  padding-bottom: 0.08em;
+  background: linear-gradient(180deg, #ffeab8 0%, #f4c873 55%, #d8a147 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  font-size: clamp(49px, 6.5vw, 96px);
+  line-height: 1.06;
+  letter-spacing: 0.015em;
+  filter: drop-shadow(0 4px 0 rgba(0, 0, 0, 0.18));
+}
+
+.hero__sub {
+  max-width: 545px;
+  margin-bottom: clamp(24px, 3vw, 32px);
+  color: rgba(248, 237, 216, 0.82);
+  font-size: clamp(15px, 1.3vw, 18px);
+  line-height: 1.95;
+  text-wrap: pretty;
+}
+
+.hero__sub strong {
+  color: var(--gold-200);
+  font-weight: 700;
+}
+
+.hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 13px;
+  margin-bottom: clamp(26px, 3vw, 36px);
+}
+
+.date-ticket {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 68px;
+  padding: 9px 18px 9px 16px;
+  border: 1px solid rgba(241, 208, 139, 0.28);
+  border-radius: 15px;
+  background: rgba(255, 247, 228, 0.06);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+.date-ticket__num {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 2px;
+  padding-right: 14px;
+  border-right: 1px solid rgba(241, 208, 139, 0.26);
+  color: var(--gold-300);
+  font-family: var(--font-num);
+  font-size: 31px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.04em;
+}
+
+.date-ticket__num small {
+  font-size: 18px;
+  opacity: 0.65;
+}
+
+.date-ticket__text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  line-height: 1.35;
+}
+
+.date-ticket__text strong {
+  color: #fff0d3;
+  font-size: 14px;
+  letter-spacing: 0.06em;
+}
+
+.date-ticket__text small {
+  color: rgba(246, 231, 204, 0.6);
+  font-size: 11px;
+  letter-spacing: 0.1em;
+}
+
+.countdown {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 68px;
+  padding: 9px 19px;
+  border-radius: 15px;
+  background: var(--cream);
+  color: var(--green-900);
+  box-shadow: 0 9px 0 rgba(0, 0, 0, 0.15), 0 16px 28px rgba(0, 0, 0, 0.13);
+  transform: rotate(-1.2deg);
+}
+
+.countdown__label {
+  max-width: 10em;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.12em;
+}
+
+.countdown__value {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.countdown__value strong {
+  color: var(--red-700);
+  font-family: var(--font-num);
+  font-size: 35px;
+  line-height: 1;
+}
+
+.countdown__value small {
+  color: var(--ink-soft);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.countdown.is-today .countdown__value strong {
+  font-family: var(--font-display);
+  font-size: 24px;
+  letter-spacing: 0.04em;
+}
+
+.countdown.is-today .countdown__value small,
+.countdown.is-after .countdown__label {
+  display: none;
+}
+
+.countdown.is-after .countdown__value strong {
+  font-family: var(--font-display);
+  font-size: 21px;
+  letter-spacing: 0.03em;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 23px;
+}
+
+.hero__note {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0;
+  color: rgba(247, 231, 203, 0.55);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+}
+
+.hero__note span {
+  color: var(--gold-400);
+  font-size: 10px;
+}
+
+.hero__cue {
+  position: absolute;
+  left: 50%;
+  bottom: 25px;
+  z-index: 2;
+  display: none;
+  align-items: center;
+  flex-direction: column;
+  gap: 8px;
+  color: rgba(247, 232, 205, 0.5);
+  font-size: 10px;
+  letter-spacing: 0.25em;
+  text-decoration: none;
+  transform: translateX(-50%);
+}
+
+.hero__cue i {
+  position: relative;
+  display: block;
+  width: 1px;
+  height: 30px;
+  overflow: hidden;
+  background: rgba(241, 208, 139, 0.22);
+}
+
+.hero__cue i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--gold-300);
+  animation: cueDrop 2.2s ease-in-out infinite;
+}
+
+@keyframes cueDrop {
+  0% { transform: translateY(-100%); }
+  60%, 100% { transform: translateY(100%); }
+}
+
+/* ---- Hero illustration: three mahjong tiles ---- */
+
+.hero-art {
+  position: relative;
+  isolation: isolate;
+  justify-self: end;
+  width: 100%;
+  max-width: 500px;
+  aspect-ratio: 1 / 1;
+  container-type: inline-size;
+}
+
+.hero-art__halo {
+  position: absolute;
+  inset: 5% 3% 10%;
+  z-index: -1;
+  border: 1px solid rgba(239, 208, 138, 0.22);
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 40% 34%, rgba(242, 193, 104, 0.29), rgba(242, 193, 104, 0.06) 46%, transparent 70%);
+  box-shadow: 0 0 0 1.7cqw rgba(239, 208, 138, 0.03), inset 0 0 0 1px rgba(239, 208, 138, 0.05);
+}
+
+.hero-art__halo::before {
+  content: "";
+  position: absolute;
+  inset: 7%;
+  border: 1px dashed rgba(239, 208, 138, 0.27);
+  border-radius: 50%;
+}
+
+.hero-art__halo::after {
+  content: "";
+  position: absolute;
+  inset: 16%;
+  border: 1px solid rgba(239, 208, 138, 0.09);
+  border-radius: 50%;
+}
+
+.hero-art__year {
+  position: absolute;
+  right: -4%;
+  bottom: 1%;
+  z-index: -1;
+  color: rgba(246, 228, 190, 0.055);
+  font-family: var(--font-num);
+  font-size: 25cqw;
+  font-weight: 700;
+  line-height: 0.8;
+  letter-spacing: -0.08em;
+  user-select: none;
+}
+
+.tile-art {
+  position: absolute;
+  padding: 3.5%;
+  border-radius: 11%;
+  background: linear-gradient(140deg, #d5b988 0%, #ae8f5e 48%, #8d6e40 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 246, 218, 0.42),
+    0 2.2cqw 0 #8e6d3f,
+    0 3.5cqw 0 #5d4424,
+    0 5.3cqw 7.4cqw rgba(0, 0, 0, 0.34);
+}
+
+.tile-art__face {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 7.5%;
+  background: linear-gradient(145deg, #fffbea 0%, #f7e9cb 56%, #ead5ab 100%);
+  box-shadow: inset 0 0 0 1px rgba(96, 70, 35, 0.25), inset 0 0 2.3cqw rgba(255, 255, 255, 0.7);
+}
+
+.tile-art__face::before {
+  content: "";
+  position: absolute;
+  inset: 5%;
+  border: 1px solid rgba(107, 79, 41, 0.25);
+  border-radius: 5%;
+  pointer-events: none;
+}
+
+.hero-tile--main {
+  left: 27%;
+  top: 12%;
+  z-index: 3;
+  width: 46%;
+  aspect-ratio: 3 / 4;
+  transform: rotate(-3deg);
+  animation: tileFloat 6s ease-in-out infinite;
+}
+
+.hero-tile--zhong,
+.hero-tile--fa {
+  z-index: 2;
+  width: 31%;
+  aspect-ratio: 3 / 4;
+}
+
+.hero-tile--zhong {
+  left: 2%;
+  top: 26%;
+  transform: rotate(-13deg);
+}
+
+.hero-tile--fa {
+  right: 1%;
+  top: 22%;
+  transform: rotate(11deg);
+}
+
+.tile-main-char {
+  position: relative;
+  z-index: 1;
+  color: var(--red-600);
+  font-family: var(--font-display);
+  font-size: 31cqw;
+  font-weight: 700;
+  line-height: 1;
+  text-shadow: 0 0.25cqw 0 rgba(112, 34, 27, 0.15);
+}
+
+.hero-tile--zhong .tile-char,
+.hero-tile--fa .tile-char {
+  font-family: var(--font-display);
+  font-size: 18cqw;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.hero-tile--zhong .tile-char {
+  color: #b1362c;
+}
+
+.hero-tile--fa .tile-char {
+  color: #136851;
+}
+
+.tile-mini {
+  position: absolute;
+  top: 12%;
+  left: 0;
+  width: 100%;
+  color: rgba(101, 78, 45, 0.72);
+  font-family: var(--font-body);
+  font-size: 2.9cqw;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.26em;
+  text-align: center;
+  text-indent: 0.26em;
+}
+
+.tile-mini--bottom {
+  top: auto;
+  bottom: 12%;
+  color: rgba(125, 32, 27, 0.7);
+}
+
+.tile-corner {
+  position: absolute;
+  color: currentColor;
+  font-family: var(--font-display);
+  font-size: 4.4cqw;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1;
+  opacity: 0.8;
+}
+
+.tile-corner--tl {
+  top: 9%;
+  left: 11%;
+}
+
+.tile-corner--br {
+  right: 11%;
+  bottom: 9%;
+  transform: rotate(180deg);
+}
+
+.hero-tile--zhong .tile-corner {
+  color: #a83128;
+}
+
+.hero-tile--fa .tile-corner {
+  color: #11654f;
+}
+
+.hero-art__plaque {
+  position: absolute;
+  left: 21%;
+  top: 82%;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3.2cqw;
+  width: 58%;
+  padding: 2.7cqw 3.5cqw;
+  border: 1px solid rgba(150, 103, 42, 0.35);
+  border-radius: 4px;
+  background: linear-gradient(180deg, #fbf0d8, #eddbaf);
+  color: var(--green-900);
+  box-shadow: 0 1.3cqw 0 #b38b4c, 0 2.8cqw 4.8cqw rgba(0, 0, 0, 0.32), inset 0 0 0 2px rgba(255, 250, 235, 0.5);
+  transform: rotate(-2.2deg);
+}
+
+.hero-art__plaque span {
+  font-size: 3cqw;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.15em;
+  white-space: nowrap;
+}
+
+.hero-art__plaque i {
+  width: 1px;
+  height: 5.5cqw;
+  background: rgba(74, 56, 31, 0.25);
+}
+
+.hero-art__plaque strong {
+  font-family: var(--font-display);
+  font-size: 5.7cqw;
+  line-height: 1;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+.hero-art__stamp {
+  position: absolute;
+  top: 3%;
+  right: 2%;
+  z-index: 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 18%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(241, 208, 139, 0.7);
+  border-radius: 50%;
+  background: rgba(8, 37, 30, 0.88);
+  box-shadow: inset 0 0 0 0.65cqw var(--green-900), inset 0 0 0 0.82cqw rgba(241, 208, 139, 0.55), 0 1.4cqw 2.8cqw rgba(0, 0, 0, 0.24);
+  color: var(--gold-300);
+  font-family: var(--font-display);
+  font-size: 4.1cqw;
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: 0.12em;
+  text-indent: 0.12em;
+  transform: rotate(9deg);
+}
+
+.hero-art__chip {
+  position: absolute;
+  z-index: 4;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 0.75cqw dashed #f1cf88;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 30%, #ca4e3e, #9e2c25 46%, #6e1916 100%);
+  box-shadow: inset 0 0 0 0.7cqw #8e241f, inset 0 0 0 1cqw rgba(244, 214, 152, 0.72), 0 2cqw 3cqw rgba(0, 0, 0, 0.35);
+  color: var(--gold-200);
+  font-family: var(--font-display);
+  font-size: 4cqw;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.hero-art__chip--a {
+  left: 0.5%;
+  top: 66%;
+  width: 14%;
+  transform: rotate(-12deg);
+}
+
+.hero-art__chip--b {
+  left: 10%;
+  top: 77%;
+  z-index: 3;
+  width: 11%;
+  font-size: 3.1cqw;
+  transform: rotate(8deg);
+  opacity: 0.95;
+}
+
+.hero-art__spark {
+  position: absolute;
+  z-index: 4;
+  color: var(--gold-300);
+  font-family: var(--font-num);
+  line-height: 1;
+  animation: sparkle 2.8s ease-in-out infinite alternate;
+}
+
+.hero-art__spark--1 {
+  top: 14%;
+  left: 24%;
+  font-size: 4.6cqw;
+}
+
+.hero-art__spark--2 {
+  top: 11%;
+  right: 25%;
+  font-size: 2.8cqw;
+  animation-delay: -1.2s;
+}
+
+.hero-art__spark--3 {
+  top: 66%;
+  right: 2%;
+  font-size: 3.7cqw;
+  animation-delay: -0.6s;
+}
+
+@keyframes tileFloat {
+  0%, 100% { transform: translateY(0) rotate(-3deg); }
+  50% { transform: translateY(-1.5cqw) rotate(-2deg); }
+}
+
+@keyframes sparkle {
+  from { opacity: 0.35; transform: scale(0.8) rotate(0deg); }
+  to { opacity: 1; transform: scale(1.15) rotate(20deg); }
+}
+
+/* =========================================================
+   Marquee ribbon
+   ========================================================= */
+
+.marquee {
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+  border-top: 1px solid rgba(245, 212, 147, 0.55);
+  border-bottom: 1px solid rgba(245, 212, 147, 0.55);
+  background:
+    linear-gradient(180deg, rgba(255, 228, 178, 0.05), transparent 42%, rgba(43, 8, 6, 0.16)),
+    var(--red-700);
+  color: #fae9c6;
+  box-shadow: inset 0 7px 0 rgba(55, 10, 8, 0.13), 0 8px 24px rgba(57, 17, 12, 0.1);
+}
+
+.marquee__track {
+  display: flex;
+  width: max-content;
+  animation: marqueeMove 38s linear infinite;
+  will-change: transform;
+}
+
+.marquee:hover .marquee__track {
+  animation-play-state: paused;
+}
+
+.marquee__group {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+}
+
+.marquee__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 22px;
+  padding: 16px 0 16px 22px;
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.12em;
+  white-space: nowrap;
+}
+
+.marquee__item::after {
+  content: "✦";
+  color: var(--gold-300);
+  font-family: var(--font-num);
+  font-size: 11px;
+  font-weight: 400;
+}
+
+@keyframes marqueeMove {
+  to { transform: translateX(-50%); }
+}
+
+/* =========================================================
+   Generic section + headings + reveal
+   ========================================================= */
+
+.section {
+  position: relative;
+  padding: clamp(82px, 9.5vw, 136px) 0;
+  scroll-margin-top: 70px;
+}
+
+.section__watermark {
+  position: absolute;
+  right: max(12px, 4vw);
+  top: 30px;
+  z-index: 0;
+  color: rgba(151, 42, 33, 0.045);
+  font-family: var(--font-display);
+  font-size: clamp(160px, 25vw, 370px);
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+.section > .wrap {
+  position: relative;
+  z-index: 1;
+}
+
+.section-head {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr);
+  gap: clamp(20px, 3vw, 38px);
+  margin-bottom: clamp(38px, 5vw, 58px);
+}
+
+.section-head__no {
+  padding-top: 5px;
+  border-top: 1px solid rgba(151, 42, 33, 0.55);
+  color: var(--red-700);
+  font-family: var(--font-num);
+  font-size: 27px;
+  font-style: italic;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+}
+
+.kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--red-700);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.24em;
+}
+
+.kicker::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.7;
+}
+
+.section-title {
+  max-width: 850px;
+  margin: 15px 0 18px;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(43px, 5.4vw, 74px);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.005em;
+  text-wrap: balance;
+}
+
+.section-title em {
+  display: inline-block;
+  color: var(--red-700);
+  font-style: normal;
+}
+
+.section-lead {
+  max-width: 680px;
+  margin-bottom: 0;
+  color: var(--ink-soft);
+  font-size: clamp(15px, 1.3vw, 17px);
+  line-height: 1.95;
+  text-wrap: pretty;
+}
+
+.section--mahjong {
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 60% 50% at 88% 5%, rgba(193, 146, 77, 0.13), transparent 65%),
+    linear-gradient(180deg, #f4ead7 0%, #efe1c8 100%);
+}
+
+.section--mahjong::before {
+  content: "";
+  position: absolute;
+  left: -140px;
+  bottom: -180px;
+  width: 480px;
+  height: 480px;
+  border: 1px solid rgba(151, 42, 33, 0.09);
+  border-radius: 50%;
+  box-shadow: 0 0 0 26px rgba(151, 42, 33, 0.025), 0 0 0 52px rgba(151, 42, 33, 0.022);
+  pointer-events: none;
+}
+
+/* =========================================================
+   Mahjong table
+   ========================================================= */
+
+.table {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(18px, 3vw, 34px);
+  padding-bottom: clamp(22px, 3vw, 32px);
+  overflow: hidden;
+  border: 1px solid rgba(246, 222, 169, 0.36);
+  border-radius: 30px;
+  background:
+    radial-gradient(ellipse 54% 62% at 51% 44%, rgba(47, 133, 104, 0.55), transparent 70%),
+    linear-gradient(145deg, #0d3b30 0%, #14513f 46%, #0a2e26 100%);
+  color: var(--cream);
+  box-shadow:
+    0 38px 78px rgba(13, 47, 38, 0.24),
+    0 8px 0 #08271f,
+    inset 0 0 0 7px rgba(4, 28, 22, 0.45),
+    inset 0 0 0 8px rgba(241, 208, 139, 0.2);
+}
+
+.table::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    radial-gradient(rgba(246, 223, 173, 0.17) 1px, transparent 1.35px),
+    linear-gradient(115deg, transparent 0 60%, rgba(255, 255, 255, 0.025) 60% 60.3%, transparent 60.3%);
+  background-size: 24px 24px, 100% 100%;
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.table::after {
+  content: "";
+  position: absolute;
+  inset: 15px;
+  z-index: -1;
+  border: 1px solid rgba(241, 208, 139, 0.14);
+  border-radius: 19px;
+  pointer-events: none;
+}
+
+.table__top {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 22px;
+  padding: 3px 8px 24px;
+  color: rgba(247, 230, 198, 0.64);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.2em;
+}
+
+.table__top span {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.table__top strong {
+  color: var(--gold-300);
+  font-weight: 700;
+}
+
+.status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #ebc46e;
+  box-shadow: 0 0 0 4px rgba(235, 196, 110, 0.12);
+}
+
+.table__body {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: minmax(128px, 172px) minmax(190px, 224px) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(18px, 3.2vw, 42px);
+}
+
+.wall {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.wall__stack {
+  position: relative;
+  width: 130px;
+  height: 172px;
+  filter: drop-shadow(0 16px 18px rgba(0, 0, 0, 0.24));
+}
+
+.tile-stack {
+  position: absolute;
+  width: 68px;
+  height: 90px;
+  border: 1px solid rgba(246, 223, 173, 0.46);
+  border-radius: 9px;
+  background:
+    linear-gradient(45deg, transparent 46%, rgba(244, 220, 165, 0.16) 46% 54%, transparent 54%) 0 0 / 13px 13px,
+    linear-gradient(-45deg, transparent 46%, rgba(244, 220, 165, 0.16) 46% 54%, transparent 54%) 0 0 / 13px 13px,
+    linear-gradient(145deg, #237b5d 0%, #0e4e3b 55%, #0a3d2e 100%);
+  box-shadow: inset 0 0 0 4px #0d4938, inset 0 0 0 5px rgba(246, 223, 173, 0.48), 0 5px 0 #062b22, 0 9px 0 #041f19;
+}
+
+.tile-stack::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 24px;
+  height: 24px;
+  border: 1px solid rgba(244, 220, 165, 0.68);
+  transform: translate(-50%, -50%) rotate(45deg);
+  box-shadow: inset 0 0 0 3px #0b4535, inset 0 0 0 4px rgba(244, 220, 165, 0.35);
+}
+
+.tile-stack--1 { left: 2px; top: 2px; transform: rotate(-8deg); }
+.tile-stack--2 { right: 2px; top: 15px; transform: rotate(7deg); }
+.tile-stack--3 { left: 14px; top: 61px; transform: rotate(-3deg); }
+.tile-stack--4 { right: 13px; top: 71px; transform: rotate(5deg); }
+
+.wall__caption {
+  color: rgba(247, 231, 204, 0.56);
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  white-space: nowrap;
+}
+
+.draw-zone {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+
+.active-tile {
+  appearance: none;
+  display: block;
+  flex-shrink: 0;
+  width: clamp(168px, 17.5vw, 210px);
+  aspect-ratio: 3 / 4;
+  padding: 0;
+  border: 0;
+  border-radius: 12%;
+  background: transparent;
+  color: inherit;
+  perspective: 1100px;
+  cursor: pointer;
+}
+
+.active-tile:disabled {
+  cursor: wait;
+}
+
+.active-tile__inner {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: 12%;
+  transform-style: preserve-3d;
+  transition: transform 0.68s cubic-bezier(0.2, 0.72, 0.2, 1);
+}
+
+.active-tile.is-revealed .active-tile__inner {
+  transform: rotateY(180deg);
+}
+
+.active-tile__side {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border-radius: 12%;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+}
+
+.active-tile__back {
+  border: 1px solid rgba(246, 223, 173, 0.6);
+  background:
+    linear-gradient(45deg, transparent 46%, rgba(244, 220, 165, 0.16) 46% 54%, transparent 54%) 0 0 / 19px 19px,
+    linear-gradient(-45deg, transparent 46%, rgba(244, 220, 165, 0.16) 46% 54%, transparent 54%) 0 0 / 19px 19px,
+    linear-gradient(145deg, #2b8868 0%, #105541 52%, #0a3b2e 100%);
+  box-shadow:
+    inset 0 0 0 6px #0d4a38,
+    inset 0 0 0 7.5px rgba(246, 223, 173, 0.65),
+    inset 0 0 0 12px rgba(9, 62, 46, 0.85),
+    inset 0 0 0 13px rgba(246, 223, 173, 0.24),
+    0 9px 0 #062b22,
+    0 16px 0 #041f18,
+    0 30px 34px rgba(0, 0, 0, 0.38);
+}
+
+.back-emblem {
+  display: grid;
+  place-items: center;
+  width: 33%;
+  aspect-ratio: 1;
+  border: 1px solid rgba(247, 223, 169, 0.82);
+  background: #0b3d2f;
+  box-shadow: inset 0 0 0 3px #0b3d2f, inset 0 0 0 4px rgba(247, 223, 169, 0.48), 0 0 0 4px #0b3d2f, 0 0 0 5px rgba(247, 223, 169, 0.4);
+  color: var(--gold-200);
+  font-family: var(--font-display);
+  font-size: clamp(24px, 2.6vw, 32px);
+  font-weight: 700;
+  line-height: 1;
+  transform: rotate(45deg);
+}
+
+.back-emblem i {
+  display: block;
+  font-style: normal;
+  transform: rotate(-45deg);
+}
+
+.active-tile:not(.is-revealed):not(.is-drawing):hover .active-tile__inner {
+  transform: translateY(-6px) rotateZ(-2deg);
+}
+
+.active-tile.is-drawing,
+.btn.is-drawing {
+  cursor: wait;
+}
+
+.btn.is-drawing {
+  opacity: 0.7;
+  transform: none;
+}
+
+.active-tile__front {
+  padding: 4%;
+  background: linear-gradient(140deg, #d7bd91 0%, #a98b5b 55%, #87693f 100%);
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 247, 224, 0.45),
+    inset 0 0 0 7% #f8edd4,
+    0 9px 0 #8b6a3e,
+    0 15px 0 #5d4324,
+    0 26px 34px rgba(0, 0, 0, 0.34);
+  transform: rotateY(180deg);
+}
+
+.tile-face {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 8%;
+  background: linear-gradient(145deg, #fffbea 0%, #f7e9cb 55%, #ead5ab 100%);
+  box-shadow: inset 0 0 0 1px rgba(98, 70, 35, 0.24), inset 0 0 26px rgba(255, 255, 255, 0.64);
+  color: #1b4952;
+  font-family: var(--font-display);
+  font-size: clamp(60px, 7.7vw, 100px);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.tile-face::before {
+  content: "";
+  position: absolute;
+  inset: 5%;
+  border: 1px solid rgba(112, 82, 43, 0.24);
+  border-radius: 5%;
+  pointer-events: none;
+}
+
+.tile-face__corner {
+  position: absolute;
+  top: 9%;
+  left: 11%;
+  z-index: 1;
+  color: currentColor;
+  font-family: var(--font-display);
+  font-size: 0.2em;
+  font-weight: 700;
+  line-height: 1;
+  opacity: 0.8;
+}
+
+.tile-face__corner--br {
+  top: auto;
+  left: auto;
+  right: 11%;
+  bottom: 9%;
+  transform: rotate(180deg);
+}
+
+.tile-face__main {
+  position: relative;
+  z-index: 1;
+  display: block;
+  font-size: 1.05em;
+  line-height: 0.92;
+  text-shadow: 0 0.025em 0 rgba(0, 0, 0, 0.1);
+}
+
+.tile-face--fa { color: #12664f; }
+.tile-face--zhong { color: #ae342b; }
+.tile-face--dong { color: #204a62; }
+.tile-face--bai { color: #295677; }
+.tile-face--wan { color: #24485f; }
+.tile-face--tiao { color: #17664e; }
+
+.tile-face--fa .tile-face__main,
+.tile-face--zhong .tile-face__main,
+.tile-face--dong .tile-face__main {
+  font-size: 1.34em;
+}
+
+.tile-face--bai .tile-face__main {
+  font-size: 1.02em;
+  color: #2b597a;
+}
+
+.tile-face--bai::after {
+  content: "";
+  position: absolute;
+  inset: 18%;
+  border: 0.028em solid #2b597a;
+  border-radius: 3px;
+  box-shadow: inset 0 0 0 0.02em #f7e9cb, inset 0 0 0 0.045em #2b597a;
+  opacity: 0.86;
+}
+
+.tile-face__main--suit {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0;
+  margin-top: -0.07em;
+}
+
+.tile-face__num {
+  display: block;
+  color: #214b64;
+  font-size: 0.86em;
+  line-height: 0.88;
+}
+
+.tile-face__suit-char {
+  display: block;
+  color: #ad342b;
+  font-size: 0.66em;
+  line-height: 0.9;
+}
+
+.tile-face--tiao .tile-face__num,
+.tile-face--tiao .tile-face__suit-char {
+  color: #176a51;
+}
+
+.tile-face__dots {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  place-items: center;
+  gap: 0.16em 0.21em;
+  width: 89%;
+  height: 80%;
+  padding: 0.16em 0;
+}
+
+.tile-dot {
+  display: block;
+  width: 0.265em;
+  height: 0.265em;
+  border-radius: 50%;
+  background: var(--dot);
+  box-shadow: inset 0 0 0 0.045em #fbf2dc, inset 0 0 0 0.082em var(--dot);
+}
+
+.tile-dot--red { --dot: #b5382d; }
+.tile-dot--green { --dot: #1a6b51; }
+.tile-dot--blue { --dot: #285878; }
+.tile-dot--blank { visibility: hidden; }
+
+.draw-zone__hint {
+  color: rgba(248, 230, 197, 0.58);
+  font-size: 11px;
+  line-height: 1.5;
+  letter-spacing: 0.14em;
+  text-align: center;
+}
+
+.wish-panel {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 244px;
+  padding: clamp(24px, 3vw, 36px);
+  overflow: hidden;
+  border-radius: 20px;
+  background:
+    linear-gradient(180deg, rgba(255, 250, 237, 0.96), rgba(243, 229, 201, 0.97));
+  color: var(--ink);
+  box-shadow:
+    0 18px 34px rgba(0, 0, 0, 0.24),
+    inset 0 0 0 1px rgba(125, 88, 39, 0.25),
+    inset 0 0 0 5px rgba(255, 250, 237, 0.45),
+    inset 0 0 0 6px rgba(125, 88, 39, 0.12);
+}
+
+.wish-panel::before {
+  content: "";
+  position: absolute;
+  top: 19px;
+  right: 19px;
+  bottom: 19px;
+  left: 19px;
+  border: 1px solid rgba(151, 42, 33, 0.16);
+  border-radius: 12px;
+  pointer-events: none;
+}
+
+.wish-panel::after {
+  content: "福";
+  position: absolute;
+  right: -0.09em;
+  bottom: -0.36em;
+  color: rgba(151, 42, 33, 0.055);
+  font-family: var(--font-display);
+  font-size: 12.5rem;
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+.wish-panel__content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+}
+
+.wish-panel.is-fresh .wish-panel__content {
+  animation: wishIn 0.46s cubic-bezier(0.2, 0.72, 0.2, 1) both;
+}
+
+@keyframes wishIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.wish-panel__meta {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-bottom: 14px;
+  color: var(--red-700);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0.19em;
+}
+
+.wish-panel__meta::before {
+  content: "✦";
+  font-family: var(--font-num);
+  font-size: 10px;
+  letter-spacing: 0;
+}
+
+.wish-panel__title {
+  margin-bottom: 12px;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(35px, 3.8vw, 50px);
+  font-weight: 700;
+  line-height: 1.14;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+}
+
+.wish-panel__text {
+  max-width: 420px;
+  margin-bottom: 0;
+  color: var(--ink-soft);
+  font-size: clamp(15px, 1.28vw, 17px);
+  line-height: 1.9;
+  text-wrap: pretty;
+}
+
+.table__controls {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+  margin-top: clamp(28px, 3.8vw, 40px);
+  padding-top: clamp(22px, 3vw, 30px);
+  border-top: 1px solid rgba(241, 208, 139, 0.18);
+}
+
+.draw-progress {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+}
+
+.draw-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.draw-dots i {
+  display: block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(241, 208, 139, 0.2);
+  box-shadow: inset 0 0 0 1px rgba(241, 208, 139, 0.25);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.draw-dots i.is-on {
+  background: var(--gold-300);
+  box-shadow: 0 0 0 3px rgba(241, 208, 139, 0.13), 0 0 13px rgba(241, 208, 139, 0.38);
+  transform: scale(1.08);
+}
+
+.draw-count {
+  color: rgba(247, 231, 204, 0.6);
+  font-family: var(--font-num);
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  white-space: nowrap;
+}
+
+/* =========================================================
+   Cigarette interlude
+   ========================================================= */
+
+.section--smoke {
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 45% 55% at 5% 40%, rgba(176, 132, 77, 0.12), transparent 65%),
+    linear-gradient(180deg, #efe1c8 0%, #f6edda 45%, #f0e4cd 100%);
+}
+
+.smoke-card {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(360px, 0.98fr);
+  align-items: stretch;
+  min-height: 500px;
+  overflow: hidden;
+  border: 1px solid rgba(248, 212, 143, 0.48);
+  border-radius: 30px;
+  background:
+    radial-gradient(circle at 82% 24%, rgba(245, 183, 97, 0.25), transparent 35%),
+    linear-gradient(135deg, #932b23 0%, #79201c 48%, #591614 100%);
+  color: var(--cream);
+  box-shadow: 0 32px 68px rgba(89, 26, 20, 0.24), 0 8px 0 #5e1916, inset 0 0 0 1px rgba(255, 229, 177, 0.08);
+}
+
+.smoke-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.35;
+  background-image:
+    radial-gradient(rgba(255, 229, 177, 0.18) 1px, transparent 1.4px),
+    linear-gradient(135deg, transparent 0 48%, rgba(255, 229, 177, 0.045) 48% 49%, transparent 49% 100%);
+  background-size: 24px 24px, 100% 100%;
+  -webkit-mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.25), #000);
+  mask-image: linear-gradient(90deg, rgba(0, 0, 0, 0.25), #000);
+  pointer-events: none;
+}
+
+.smoke-card::after {
+  content: "烟";
+  position: absolute;
+  left: -0.08em;
+  bottom: -0.36em;
+  z-index: -1;
+  color: rgba(255, 229, 177, 0.04);
+  font-family: var(--font-display);
+  font-size: clamp(250px, 34vw, 450px);
+  font-weight: 700;
+  line-height: 1;
+  pointer-events: none;
+  user-select: none;
+}
+
+.smoke-card__copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: clamp(30px, 5vw, 66px);
+  padding-right: clamp(16px, 2.4vw, 28px);
+}
+
+.smoke-card__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  color: var(--gold-300);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.25em;
+}
+
+.smoke-card__eyebrow::before {
+  content: "✦";
+  font-family: var(--font-num);
+  font-size: 11px;
+  letter-spacing: 0;
+}
+
+.smoke-card__copy h3 {
+  margin-bottom: 20px;
+  color: #fff1d6;
+  font-family: var(--font-display);
+  font-size: clamp(42px, 4.7vw, 66px);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.015em;
+  text-wrap: balance;
+}
+
+.smoke-card__body {
+  max-width: 430px;
+  margin-bottom: 26px;
+  color: rgba(251, 234, 206, 0.82);
+  font-size: clamp(15px, 1.3vw, 17px);
+  line-height: 1.95;
+  text-wrap: pretty;
+}
+
+.smoke-card__status {
+  width: fit-content;
+  max-width: 440px;
+  min-height: 50px;
+  margin-bottom: 25px;
+  padding: 11px 17px;
+  border-left: 2px solid var(--gold-300);
+  border-radius: 0 10px 10px 0;
+  background: rgba(255, 229, 177, 0.085);
+  color: #ffe8be;
+  font-family: var(--font-hand);
+  font-size: clamp(16px, 1.4vw, 19px);
+  font-weight: 700;
+  line-height: 1.55;
+  letter-spacing: 0.02em;
+}
+
+.smoke-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 18px;
+}
+
+.puff-count {
+  color: rgba(251, 231, 197, 0.64);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  white-space: nowrap;
+}
+
+.smoke-card__stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  padding: clamp(20px, 3vw, 36px);
+  overflow: hidden;
+}
+
+.smoke-card__stage::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 52%;
+  width: min(88%, 440px);
+  aspect-ratio: 1;
+  border: 1px solid rgba(248, 218, 158, 0.2);
+  border-radius: 50%;
+  background: radial-gradient(circle at 44% 38%, rgba(255, 221, 157, 0.19), rgba(255, 221, 157, 0.04) 48%, transparent 70%);
+  box-shadow: 0 0 0 26px rgba(248, 218, 158, 0.026), 0 0 0 52px rgba(248, 218, 158, 0.018);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+
+.smoke-card__stamp {
+  position: absolute;
+  top: clamp(18px, 2.6vw, 30px);
+  right: clamp(16px, 2.6vw, 30px);
+  z-index: 4;
+  display: grid;
+  place-items: center;
+  width: clamp(98px, 10vw, 124px);
+  aspect-ratio: 1;
+  padding: 10px;
+  border: 1px solid rgba(247, 213, 146, 0.72);
+  border-radius: 50%;
+  background: rgba(72, 16, 14, 0.34);
+  box-shadow: inset 0 0 0 4px rgba(93, 24, 20, 0.75), inset 0 0 0 5px rgba(247, 213, 146, 0.42), 0 10px 24px rgba(40, 7, 6, 0.24);
+  color: #f5d691;
+  font-family: var(--font-display);
+  font-size: clamp(13px, 1.27vw, 16px);
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 0.07em;
+  text-align: center;
+  transform: rotate(7deg);
+}
+
+.smoke-art {
+  --ember-x: 82.74%;
+  --ember-y: 62.7%;
+  position: relative;
+  z-index: 2;
+  width: min(100%, 500px);
+  margin-top: 12px;
+}
+
+.cigarette {
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.cigarette #cigEmbers {
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.smoke-art.is-lit .cigarette #cigEmbers {
+  opacity: 1;
+}
+
+.smoke-art #cigAsh {
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.smoke-art.is-finished #cigAsh {
+  opacity: 1;
+}
+
+.smoke-art.is-lit .cigarette #cigEmbers #cigGlow {
+  animation: emberPulse 1.8s ease-in-out infinite alternate;
+}
+
+@keyframes emberPulse {
+  from { opacity: 0.3; }
+  to { opacity: 0.62; }
+}
+
+.smoke-layer {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.smoke-wisp {
+  position: absolute;
+  left: var(--ember-x);
+  top: var(--ember-y);
+  width: 17%;
+  height: 52%;
+  opacity: 0;
+  transform: translate(-52%, -100%) rotate(4deg);
+  transition: opacity 0.55s ease;
+  pointer-events: none;
+}
+
+.smoke-art.is-lit .smoke-wisp {
+  opacity: 0.75;
+}
+
+.smoke-wisp svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.smoke-wisp path {
+  fill: none;
+  stroke: rgba(255, 243, 225, 0.7);
+  stroke-width: 3.2;
+  stroke-linecap: round;
+  stroke-dasharray: 14 16;
+  filter: blur(0.4px);
+  animation: wispDrift 3.9s linear infinite;
+}
+
+.smoke-wisp path:nth-child(2) {
+  opacity: 0.45;
+  stroke-width: 2;
+  animation-duration: 5.2s;
+  animation-delay: -2.3s;
+}
+
+@keyframes wispDrift {
+  from { stroke-dashoffset: 0; transform: translateY(5px); }
+  to { stroke-dashoffset: -60; transform: translateY(-7px); }
+}
+
+.smoke-puff {
+  position: absolute;
+  left: var(--ember-x);
+  top: var(--ember-y);
+  width: 38px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 42% 36%, rgba(255, 250, 240, 0.64), rgba(255, 241, 220, 0.24) 45%, transparent 70%);
+  filter: blur(4px);
+  opacity: 0;
+  pointer-events: none;
+  animation: puffUp var(--dur, 3s) cubic-bezier(0.2, 0.55, 0.4, 1) var(--delay, 0s) forwards;
+}
+
+@keyframes puffUp {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.28) rotate(0deg); }
+  16% { opacity: 0.92; }
+  55% { opacity: 0.58; }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--drift, 0px)), calc(-50% - 188px)) scale(var(--scale, 2.5)) rotate(26deg); }
+}
+
+/* =========================================================
+   Wish + cake
+   ========================================================= */
+
+.section--wish {
+  isolation: isolate;
+  overflow: hidden;
+  color: var(--cream);
+  background:
+    radial-gradient(ellipse 55% 60% at 35% 46%, rgba(34, 110, 85, 0.54), transparent 64%),
+    radial-gradient(ellipse 42% 45% at 92% 8%, rgba(173, 55, 43, 0.25), transparent 65%),
+    linear-gradient(150deg, #092b24 0%, #0e3b30 48%, #07261f 100%);
+}
+
+.section--wish::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background-image: radial-gradient(rgba(248, 228, 182, 0.18) 1px, transparent 1.3px);
+  background-size: 26px 26px;
+  -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent 78%);
+  mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.8), transparent 78%);
+  pointer-events: none;
+}
+
+.section-head--light .section-head__no {
+  border-top-color: rgba(239, 208, 138, 0.56);
+  color: var(--gold-300);
+}
+
+.section-head--light .kicker {
+  color: var(--gold-300);
+}
+
+.section-head--light .section-title {
+  color: #fbf0da;
+  text-shadow: 0 4px 0 rgba(0, 0, 0, 0.12);
+}
+
+.section-head--light .section-title em {
+  color: var(--gold-300);
+}
+
+.section-head--light .section-lead {
+  color: rgba(248, 236, 214, 0.72);
+}
+
+.wish-stage {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  align-items: center;
+  gap: clamp(24px, 4vw, 62px);
+  padding: clamp(15px, 2vw, 28px) 0 10px;
+}
+
+.cake-wrap {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.cake {
+  width: min(100%, 570px);
+  height: auto;
+  overflow: visible;
+}
+
+.flame {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: flameFlicker 1.4s ease-in-out infinite alternate;
+  transition: opacity 0.35s ease, transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.flame--2 {
+  animation-delay: -0.55s;
+}
+
+.flame--3 {
+  animation-delay: -0.95s;
+}
+
+.flame-glow {
+  transition: opacity 0.5s ease;
+}
+
+.candle-smoke {
+  opacity: 0;
+  pointer-events: none;
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+}
+
+.wish-stage.is-blown .flame {
+  opacity: 0;
+  transform: translateY(-12px) scale(0.18);
+  animation: none;
+}
+
+.wish-stage.is-blown .flame-glow {
+  opacity: 0;
+}
+
+.wish-stage.is-blown .candle-smoke {
+  animation: candleSmoke 2.7s ease-out both;
+}
+
+.wish-stage.is-blown .candle-smoke--2 {
+  animation-delay: 0.12s;
+}
+
+.wish-stage.is-blown .candle-smoke--3 {
+  animation-delay: 0.25s;
+}
+
+@keyframes flameFlicker {
+  0% { transform: rotate(-3deg) scale(0.96, 1.03); }
+  35% { transform: rotate(2.5deg) scale(1.04, 0.97); }
+  70% { transform: rotate(-1.5deg) scale(0.98, 1.05); }
+  100% { transform: rotate(3deg) scale(1.03, 0.96); }
+}
+
+@keyframes candleSmoke {
+  0% { opacity: 0; transform: translateY(8px); stroke-dashoffset: 38; }
+  22% { opacity: 0.8; }
+  100% { opacity: 0; transform: translateY(-40px); stroke-dashoffset: 0; }
+}
+
+.wish-stage__panel {
+  position: relative;
+  z-index: 2;
+  max-width: 470px;
+  padding: clamp(10px, 2vw, 20px) 0;
+}
+
+.wish-stage__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  margin-bottom: 17px;
+  color: var(--gold-300);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.24em;
+}
+
+.wish-stage__eyebrow::before {
+  content: "";
+  width: 28px;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.7;
+}
+
+.wish-stage__panel h3 {
+  margin-bottom: 19px;
+  color: #fff0d6;
+  font-family: var(--font-display);
+  font-size: clamp(43px, 4.8vw, 67px);
+  font-weight: 700;
+  line-height: 1.16;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+}
+
+.wish-stage__message {
+  max-width: 430px;
+  min-height: 3.9em;
+  margin-bottom: 27px;
+  color: rgba(248, 235, 212, 0.78);
+  font-size: clamp(15px, 1.3vw, 17px);
+  line-height: 1.95;
+  text-wrap: pretty;
+}
+
+.wish-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 26px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.6s ease 0.15s, transform 0.6s ease 0.15s;
+}
+
+.wish-stage.is-blown .wish-tags {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.wish-tags span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 7px 13px 7px 10px;
+  border: 1px solid rgba(240, 208, 138, 0.35);
+  border-radius: 999px;
+  background: rgba(255, 241, 211, 0.06);
+  color: #f5dca8;
+  font-family: var(--font-hand);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: 0.06em;
+}
+
+.wish-tags span::before {
+  content: "✦";
+  color: var(--gold-300);
+  font-family: var(--font-num);
+  font-size: 10px;
+}
+
+.wish-stage.is-blown .cake {
+  animation: cakeJoy 0.9s cubic-bezier(0.2, 0.8, 0.3, 1) both;
+}
+
+.cake-spark {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: cakeSpark 2.6s ease-in-out infinite alternate;
+}
+
+.cake-spark--2 {
+  animation-delay: -1.1s;
+}
+
+.cake-spark--3 {
+  animation-delay: -0.5s;
+}
+
+@keyframes cakeSpark {
+  from { opacity: 0.3; transform: scale(0.72) rotate(0deg); }
+  to { opacity: 1; transform: scale(1.1) rotate(22deg); }
+}
+
+@keyframes cakeJoy {
+  0% { transform: scale(1); }
+  35% { transform: scale(1.018) translateY(-4px); }
+  100% { transform: scale(1); }
+}
+
+#confetti {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: block;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+}
+
+/* =========================================================
+   Letter
+   ========================================================= */
+
+.section--letter {
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 46% 56% at 8% 20%, rgba(188, 137, 74, 0.13), transparent 65%),
+    linear-gradient(180deg, #f4ead7 0%, #f7efdf 100%);
+}
+
+.letter-wrap {
+  display: grid;
+  grid-template-columns: minmax(260px, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: clamp(32px, 5vw, 72px);
+}
+
+.letter-side {
+  position: relative;
+  padding-bottom: 20px;
+}
+
+.letter-side__title {
+  margin: 17px 0 22px;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(42px, 4.2vw, 58px);
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: 0;
+  text-wrap: balance;
+}
+
+.letter-side p {
+  margin-bottom: 0;
+  color: var(--ink-soft);
+  font-size: 16px;
+  line-height: 2;
+}
+
+.letter-side__seal {
+  display: inline-grid;
+  place-items: center;
+  width: 78px;
+  height: 78px;
+  margin-top: 30px;
+  border: 2px solid rgba(151, 42, 33, 0.72);
+  border-radius: 8px;
+  background: rgba(151, 42, 33, 0.05);
+  box-shadow: inset 0 0 0 3px var(--paper), inset 0 0 0 4px rgba(151, 42, 33, 0.45);
+  color: var(--red-700);
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: 0.09em;
+  text-align: center;
+  transform: rotate(-5deg);
+}
+
+.letter {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(30px, 4.5vw, 58px) clamp(26px, 4.6vw, 60px) clamp(34px, 4vw, 52px);
+  border: 1px solid rgba(129, 96, 55, 0.24);
+  border-radius: 4px;
+  background-color: #fcf4e3;
+  background-image:
+    linear-gradient(to bottom, transparent 0 calc(100% - 1px), rgba(151, 42, 33, 0.105) calc(100% - 1px) 100%),
+    radial-gradient(ellipse at 20% 10%, rgba(255, 255, 255, 0.7), transparent 55%);
+  background-size: 100% 44px, 100% 100%;
+  background-position: 0 41px, 0 0;
+  color: var(--ink);
+  box-shadow:
+    10px 12px 0 #d9c29b,
+    22px 30px 46px rgba(74, 52, 27, 0.2),
+    inset 0 0 0 1px rgba(255, 253, 244, 0.7),
+    inset 0 0 0 7px rgba(151, 42, 33, 0.035);
+  transform: rotate(-0.7deg);
+}
+
+.letter::before {
+  content: "";
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  bottom: 20px;
+  left: 20px;
+  z-index: -1;
+  border: 1px solid rgba(151, 42, 33, 0.17);
+  pointer-events: none;
+}
+
+.letter::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: clamp(30px, 4vw, 48px);
+  bottom: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, rgba(151, 42, 33, 0.16) 8%, rgba(151, 42, 33, 0.16) 92%, transparent);
+  pointer-events: none;
+}
+
+.letter__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-bottom: clamp(20px, 3vw, 30px);
+  padding-bottom: 15px;
+  border-bottom: 1px dashed rgba(112, 82, 46, 0.28);
+}
+
+.letter__to {
+  color: var(--red-700);
+  font-family: var(--font-hand);
+  font-size: clamp(16px, 1.4vw, 19px);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.letter__date {
+  color: var(--ink-faint);
+  font-family: var(--font-num);
+  font-size: 12px;
+  letter-spacing: 0.13em;
+}
+
+.letter h3 {
+  margin-bottom: 4px;
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-size: clamp(27px, 2.8vw, 37px);
+  font-weight: 700;
+  line-height: 1.5;
+  letter-spacing: 0.03em;
+}
+
+.letter p {
+  margin-bottom: 0;
+  color: #352b21;
+  font-family: var(--font-hand);
+  font-size: clamp(17px, 1.42vw, 20px);
+  font-weight: 500;
+  line-height: 2.2;
+  letter-spacing: 0.025em;
+  text-wrap: pretty;
+}
+
+.letter p strong {
+  position: relative;
+  color: var(--red-700);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.letter p .nowrap {
+  white-space: nowrap;
+}
+
+.letter p strong::after {
+  content: "";
+  position: absolute;
+  left: -1px;
+  right: -1px;
+  bottom: 0.08em;
+  height: 0.32em;
+  z-index: -1;
+  background: rgba(222, 171, 82, 0.38);
+  transform: rotate(-1.2deg);
+}
+
+.letter__sign {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 1px;
+  margin-top: 22px;
+  padding-right: 96px;
+  color: var(--ink);
+  font-family: var(--font-hand);
+  line-height: 1.65;
+  text-align: right;
+}
+
+.letter__sign span:first-child {
+  font-size: clamp(19px, 1.7vw, 24px);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+
+.letter__sign span:last-child {
+  color: var(--ink-faint);
+  font-family: var(--font-num);
+  font-size: 12px;
+  letter-spacing: 0.13em;
+}
+
+.letter__stamp {
+  position: absolute;
+  right: clamp(26px, 3.6vw, 48px);
+  bottom: clamp(26px, 3.2vw, 43px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: clamp(66px, 6.7vw, 88px);
+  aspect-ratio: 1;
+  border: 2px solid rgba(151, 42, 33, 0.8);
+  border-radius: 50%;
+  background: rgba(151, 42, 33, 0.035);
+  box-shadow: inset 0 0 0 3px #fcf4e3, inset 0 0 0 4px rgba(151, 42, 33, 0.65);
+  color: var(--red-700);
+  line-height: 1;
+  transform: rotate(8deg);
+  opacity: 0.86;
+}
+
+.letter__stamp span {
+  font-family: var(--font-display);
+  font-size: clamp(28px, 2.8vw, 37px);
+  font-weight: 700;
+}
+
+.letter__stamp small {
+  margin-top: 4px;
+  font-family: var(--font-body);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  transform: scale(0.9);
+}
+
+/* =========================================================
+   Footer
+   ========================================================= */
+
+.site-footer {
+  position: relative;
+  overflow: hidden;
+  padding: 44px 0 36px;
+  background:
+    radial-gradient(ellipse 40% 160% at 88% 0%, rgba(28, 94, 72, 0.5), transparent 65%),
+    var(--green-950);
+  color: rgba(247, 233, 209, 0.72);
+}
+
+.site-footer::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(241, 208, 139, 0.55), transparent);
+}
+
+.site-footer__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px 30px;
+}
+
+.site-footer__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #f9ecd2;
+  font-family: var(--font-display);
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.site-footer__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  margin-left: auto;
+  text-align: right;
+}
+
+.site-footer__meta p {
+  margin-bottom: 0;
+  font-size: 12px;
+  line-height: 1.7;
+  letter-spacing: 0.12em;
+}
+
+.site-footer__meta p:last-child {
+  color: rgba(247, 233, 209, 0.48);
+}
+
+.site-footer__heart {
+  color: #dc8263;
+}
+
+.site-footer__top {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 0;
+  color: var(--gold-300);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.site-footer__top:hover {
+  color: #fff0ce;
+}
+
+/* =========================================================
+   Scroll reveal (only when JavaScript is running)
+   ========================================================= */
+
+.js .reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.85s cubic-bezier(0.2, 0.7, 0.2, 1), transform 0.85s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.js .hero__copy > * {
+  animation: heroUp 0.85s cubic-bezier(0.2, 0.72, 0.2, 1) both;
+}
+
+.js .hero__copy > :nth-child(1) { animation-delay: 0.08s; }
+.js .hero__copy > :nth-child(2) { animation-delay: 0.16s; }
+.js .hero__copy > :nth-child(3) { animation-delay: 0.25s; }
+.js .hero__copy > :nth-child(4) { animation-delay: 0.33s; }
+.js .hero__copy > :nth-child(5) { animation-delay: 0.41s; }
+.js .hero__copy > :nth-child(6) { animation-delay: 0.49s; }
+
+.js .hero-art {
+  animation: heroArtIn 1.05s cubic-bezier(0.2, 0.72, 0.2, 1) 0.15s both;
+}
+
+@keyframes heroUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes heroArtIn {
+  from { opacity: 0; transform: translateY(24px) scale(0.96) rotate(1.5deg); }
+  to { opacity: 1; transform: translateY(0) scale(1) rotate(0); }
+}
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+
+@media (min-width: 980px) and (min-height: 760px) {
+  .hero__cue {
+    display: flex;
+  }
+}
+
+@media (max-width: 1040px) {
+  .hero__inner {
+    grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+    gap: 24px;
+  }
+
+  .table__body {
+    grid-template-columns: minmax(118px, 150px) minmax(185px, 214px) minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .smoke-card {
+    grid-template-columns: minmax(0, 1fr) minmax(330px, 0.92fr);
+  }
+}
+
+@media (max-width: 900px) {
+  :root {
+    --wrap: min(100% - 40px, 720px);
+  }
+
+  .nav__links {
+    gap: 22px;
+  }
+
+  .hero {
+    min-height: auto;
+    padding: 128px 0 82px;
+  }
+
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 42px;
+  }
+
+  .hero__copy {
+    max-width: 660px;
+  }
+
+  .hero__name {
+    font-size: clamp(88px, 18vw, 152px);
+  }
+
+  .hero__wish {
+    font-size: clamp(49px, 10.4vw, 88px);
+  }
+
+  .hero-art {
+    justify-self: center;
+    max-width: 480px;
+  }
+
+  .table__body {
+    grid-template-columns: minmax(126px, 160px) minmax(190px, 224px) minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .wish-panel {
+    padding: 24px;
+  }
+
+  .smoke-card {
+    grid-template-columns: 1fr;
+  }
+
+  .smoke-card__copy {
+    padding: clamp(30px, 6vw, 50px) clamp(24px, 6vw, 48px) 8px;
+  }
+
+  .smoke-card__stage {
+    padding: 14px clamp(24px, 6vw, 48px) 34px;
+  }
+
+  .smoke-art {
+    width: min(100%, 460px);
+  }
+
+  .wish-stage {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .cake-wrap {
+    order: 1;
+  }
+
+  .wish-stage__panel {
+    order: 2;
+    max-width: 630px;
+    margin-inline: auto;
+    text-align: center;
+    padding-bottom: 12px;
+  }
+
+  .wish-stage__eyebrow {
+    justify-content: center;
+  }
+
+  .wish-stage__message {
+    margin-inline: auto;
+  }
+
+  .wish-tags {
+    justify-content: center;
+  }
+
+  .cake {
+    width: min(100%, 520px);
+  }
+
+  .letter-wrap {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .letter-side {
+    max-width: 600px;
+    padding-bottom: 0;
+  }
+
+  .letter-side__seal {
+    position: absolute;
+    right: 6px;
+    bottom: 4px;
+    margin-top: 0;
+  }
+
+  .letter {
+    max-width: 720px;
+  }
+}
+
+@media (max-width: 720px) {
+  :root {
+    --wrap: calc(100vw - 34px);
+  }
+
+  .site-nav__inner {
+    height: 68px;
+  }
+
+  .brand__text small {
+    display: none;
+  }
+
+  .brand__text strong {
+    font-size: 17px;
+  }
+
+  .brand__seal {
+    width: 36px;
+    height: 36px;
+    font-size: 22px;
+  }
+
+  .nav__links {
+    display: none;
+  }
+
+  .nav__sound {
+    margin-left: auto;
+  }
+
+  .hero {
+    padding-top: 108px;
+  }
+
+  .hero::before {
+    inset: 12px;
+  }
+
+  .hero__eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+  }
+
+  .hero__actions .btn {
+    flex: 1 1 auto;
+  }
+
+  .section {
+    padding: 68px 0;
+  }
+
+  .section-head {
+    grid-template-columns: 42px minmax(0, 1fr);
+    gap: 13px;
+    margin-bottom: 34px;
+  }
+
+  .section-head__no {
+    font-size: 22px;
+  }
+
+  .kicker {
+    gap: 9px;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+  }
+
+  .kicker::before {
+    width: 20px;
+  }
+
+  .section-title {
+    font-size: clamp(38px, 10vw, 52px);
+  }
+
+  .table {
+    border-radius: 24px;
+    padding: 16px;
+    padding-bottom: 22px;
+  }
+
+  .table::after {
+    inset: 9px;
+    border-radius: 17px;
+  }
+
+  .table__top {
+    padding: 3px 6px 18px;
+    font-size: 10px;
+    letter-spacing: 0.13em;
+  }
+
+  .table__body {
+    grid-template-columns: minmax(104px, 0.62fr) minmax(154px, 1fr);
+    gap: 14px 18px;
+  }
+
+  .wall {
+    align-self: center;
+  }
+
+  .wall__stack {
+    transform: scale(0.82);
+    transform-origin: center;
+    margin: -14px 0;
+  }
+
+  .draw-zone {
+    gap: 13px;
+  }
+
+  .active-tile {
+    width: clamp(146px, 40vw, 180px);
+  }
+
+  .draw-zone__hint {
+    letter-spacing: 0.08em;
+  }
+
+  .wish-panel {
+    grid-column: 1 / -1;
+    min-height: 0;
+    padding: 24px 24px 23px;
+  }
+
+  .wish-panel__title {
+    font-size: clamp(32px, 8vw, 42px);
+  }
+
+  .table__controls {
+    margin-top: 22px;
+    padding-top: 20px;
+    gap: 15px;
+  }
+
+  .smoke-card {
+    border-radius: 24px;
+  }
+
+  .smoke-card__copy {
+    padding-top: 32px;
+  }
+
+  .smoke-card__copy h3 {
+    font-size: clamp(38px, 9.3vw, 52px);
+  }
+
+  .smoke-card__stage {
+    padding-top: 6px;
+  }
+
+  .smoke-card__stamp {
+    top: 6px;
+    right: 14px;
+    width: 86px;
+    font-size: 11px;
+  }
+
+  .section--wish .section-head {
+    margin-bottom: 20px;
+  }
+
+  .wish-stage {
+    padding-top: 10px;
+  }
+
+  .wish-stage__panel h3 {
+    font-size: clamp(39px, 9.8vw, 54px);
+  }
+
+  .letter {
+    padding: 30px 24px 34px 30px;
+    box-shadow: 7px 8px 0 #d9c29b, 14px 22px 36px rgba(74, 52, 27, 0.18), inset 0 0 0 1px rgba(255, 253, 244, 0.7);
+    transform: rotate(-0.3deg);
+  }
+
+  .letter::before {
+    top: 11px;
+    right: 11px;
+    bottom: 11px;
+    left: 11px;
+  }
+
+  .letter::after {
+    left: 22px;
+  }
+
+  .letter p {
+    line-height: 2.15;
+  }
+
+  .letter__sign {
+    padding-right: 78px;
+  }
+
+  .letter__stamp {
+    right: 20px;
+    bottom: 25px;
+    width: 64px;
+  }
+
+  .letter__stamp span {
+    font-size: 27px;
+  }
+
+  .letter__stamp small {
+    font-size: 7px;
+  }
+
+  .site-footer__inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .site-footer__meta {
+    align-items: flex-start;
+    margin-left: 0;
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --wrap: calc(100vw - 28px);
+  }
+
+  .site-nav__inner {
+    gap: 10px;
+  }
+
+  .brand {
+    gap: 8px;
+  }
+
+  .brand__text strong {
+    font-size: 16px;
+    letter-spacing: 0.06em;
+  }
+
+  .nav__sound {
+    padding: 8px 11px;
+    gap: 6px;
+    font-size: 12px;
+  }
+
+  .hero {
+    padding-bottom: 66px;
+  }
+
+  .hero__hello {
+    font-size: 15px;
+    letter-spacing: 0.1em;
+  }
+
+  .hero__name {
+    font-size: clamp(82px, 25vw, 120px);
+  }
+
+  .hero__wish {
+    font-size: clamp(46px, 13.8vw, 66px);
+  }
+
+  .hero__meta {
+    gap: 11px;
+  }
+
+  .date-ticket {
+    flex: 1 1 100%;
+  }
+
+  .countdown {
+    flex: 1 1 auto;
+    justify-content: space-between;
+  }
+
+  .hero__actions {
+    gap: 11px;
+  }
+
+  .hero__actions .btn {
+    flex: 1 1 100%;
+  }
+
+  .hero__note {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+  }
+
+  .hero-art {
+    max-width: 360px;
+  }
+
+  .marquee__item {
+    padding-top: 13px;
+    padding-bottom: 13px;
+    font-size: 15px;
+  }
+
+  .table__body {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 17px 10px;
+  }
+
+  .wall__caption {
+    font-size: 10px;
+    letter-spacing: 0.1em;
+  }
+
+  .active-tile {
+    width: clamp(132px, 37vw, 160px);
+  }
+
+  .draw-zone {
+    align-items: flex-end;
+    padding-right: 4px;
+  }
+
+  .draw-zone__hint {
+    font-size: 10px;
+  }
+
+  .wish-panel {
+    padding: 22px 21px;
+  }
+
+  .wish-panel__meta {
+    font-size: 10px;
+  }
+
+  .table__controls {
+    gap: 17px;
+  }
+
+  .draw-dots {
+    gap: 6px;
+  }
+
+  .smoke-card__copy {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .smoke-card__stage {
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-bottom: 24px;
+  }
+
+  .smoke-card__status {
+    font-size: 16px;
+  }
+
+  .wish-tags span {
+    font-size: 14px;
+  }
+
+  .letter-side__seal {
+    width: 64px;
+    height: 64px;
+    font-size: 18px;
+  }
+
+  .letter-side p {
+    max-width: 78%;
+    font-size: 15px;
+  }
+
+  .letter {
+    padding: 26px 20px 30px 26px;
+  }
+
+  .letter p {
+    font-size: 17px;
+    letter-spacing: 0.01em;
+  }
+
+  .letter__sign {
+    padding-right: 68px;
+  }
+
+  .letter__stamp {
+    right: 16px;
+    bottom: 21px;
+    width: 56px;
+  }
+
+  .letter__stamp span {
+    font-size: 24px;
+  }
+}
+
+/* =========================================================
+   Reduced motion & print
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .marquee__track {
+    animation: none;
+    transform: none;
+  }
+
+  .marquee__group[aria-hidden="true"] {
+    display: none;
+  }
+
+  .smoke-puff {
+    display: none;
+  }
+
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media print {
+  .site-nav,
+  .hero__cue,
+  .marquee,
+  .btn,
+  .table__controls,
+  .smoke-card__actions,
+  .puff-count,
+  #confetti,
+  .site-footer__top {
+    display: none !important;
+  }
+
+  body {
+    background: #fffaf0;
+  }
+
+  .hero,
+  .section--wish,
+  .site-footer {
+    color: #241b14;
+    background: #fffaf0;
+  }
+
+  .section {
+    padding: 34px 0;
+    break-inside: avoid;
+  }
+
+  .hero {
+    min-height: 0;
+    padding: 40px 0;
+  }
+
+  .hero__name,
+  .hero__wish,
+  .section-head--light .section-title,
+  .section-head--light .section-title em,
+  .section-head--light .kicker,
+  .wish-stage__panel h3 {
+    color: #241b14;
+    -webkit-text-fill-color: currentColor;
+    background: none;
+    text-shadow: none;
+    filter: none;
+  }
+
+  .section--mahjong,
+  .section--smoke,
+  .section--letter {
+    background: #fffaf0;
+  }
+}
+
+  </style>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到贺卡正文</a>
+
+  <header class="site-nav" id="siteNav">
+    <div class="site-nav__inner">
+      <a class="brand" href="#top" aria-label="爷爷的快乐局，回到开头">
+        <span class="brand__seal" aria-hidden="true">爷</span>
+        <span class="brand__text">
+          <strong>爷爷的快乐局</strong>
+          <small>2027 · 生日特别场</small>
+        </span>
+      </a>
+      <nav class="nav__links" aria-label="页内导航">
+        <a class="nav__link" href="#mahjong">好牌</a>
+        <a class="nav__link" href="#cigarette">好烟</a>
+        <a class="nav__link" href="#wish">许愿</a>
+        <a class="nav__link" href="#letter">家书</a>
+      </nav>
+      <button class="nav__sound music-toggle" type="button" data-music-toggle aria-pressed="false" aria-label="播放或暂停生日歌">
+        <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="nav__sound-label js-music-label">生日歌</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- =====================================================
+         HERO
+         ===================================================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero__inner">
+        <div class="hero__copy">
+          <p class="hero__eyebrow">2027 · 寿星专属生日局</p>
+          <h1 id="hero-title">
+            <span class="hero__hello">致我们家最帅的老头</span>
+            <span class="hero__name">爷爷，</span>
+            <span class="hero__wish">生日快乐。</span>
+          </h1>
+          <p class="hero__sub">一月七日，星期四，丙午年冬月三十。宜：<strong>上桌、摸好牌、收祝福</strong>，被全家稳稳地宠着。</p>
+          <div class="hero__meta">
+            <div class="date-ticket">
+              <span class="date-ticket__num" aria-hidden="true">01<small>·</small>07</span>
+              <span class="date-ticket__text">
+                <strong>2027 年 1 月 7 日</strong>
+                <small>星期四 · 冬月三十</small>
+              </span>
+            </div>
+            <div class="countdown" id="countdown" aria-label="距离生日还有几天">
+              <span class="countdown__label" id="countdownLabel">距离好日子还有</span>
+              <span class="countdown__value"><strong id="countdownNum">18</strong><small id="countdownUnit">天</small></span>
+            </div>
+          </div>
+          <div class="hero__actions">
+            <a class="btn btn--gold" href="#mahjong">入席 · 摸张好牌 <span aria-hidden="true">↓</span></a>
+            <button class="btn btn--ghost music-toggle" type="button" data-music-toggle aria-pressed="false">
+              <span aria-hidden="true">♪</span><span class="js-music-label">听一首生日歌</span>
+            </button>
+          </div>
+          <p class="hero__note"><span aria-hidden="true">✦</span> 一桌好牌 · 一根好烟 · 一屋子的爱 <span aria-hidden="true">✦</span></p>
+        </div>
+
+        <div class="hero-art" aria-hidden="true">
+          <div class="hero-art__halo"></div>
+          <span class="hero-art__year">2027</span>
+
+          <div class="tile-art hero-tile hero-tile--zhong">
+            <span class="tile-art__face">
+              <span class="tile-char">中</span>
+              <i class="tile-corner tile-corner--tl">中</i>
+              <i class="tile-corner tile-corner--br">中</i>
+            </span>
+          </div>
+          <div class="tile-art hero-tile hero-tile--fa">
+            <span class="tile-art__face">
+              <span class="tile-char">發</span>
+              <i class="tile-corner tile-corner--tl">發</i>
+              <i class="tile-corner tile-corner--br">發</i>
+            </span>
+          </div>
+          <div class="tile-art hero-tile hero-tile--main">
+            <span class="tile-art__face">
+              <i class="tile-mini">生日限定</i>
+              <b class="tile-main-char">壽</b>
+              <i class="tile-mini tile-mini--bottom">好运连连</i>
+            </span>
+          </div>
+
+          <div class="hero-art__plaque">
+            <span>今日手气</span>
+            <i></i>
+            <strong>上上签</strong>
+          </div>
+          <div class="hero-art__stamp"><span>寿星</span><span>专座</span></div>
+          <div class="hero-art__chip hero-art__chip--a">福</div>
+          <div class="hero-art__chip hero-art__chip--b">喜</div>
+          <span class="hero-art__spark hero-art__spark--1">✦</span>
+          <span class="hero-art__spark hero-art__spark--2">✦</span>
+          <span class="hero-art__spark hero-art__spark--3">✦</span>
+        </div>
+      </div>
+      <a class="hero__cue" href="#mahjong" aria-label="向下浏览好牌"><span>向下入席</span><i></i></a>
+    </section>
+
+    <!-- =====================================================
+         MARQUEE
+         ===================================================== -->
+    <div class="marquee" role="img" aria-label="祝福语：福如东海，寿比南山，吃嘛嘛香，牌运亨通，笑口常开，身体硬朗，天天开心，有人常伴">
+      <div class="marquee__track" aria-hidden="true">
+        <div class="marquee__group">
+          <span class="marquee__item">福如东海</span>
+          <span class="marquee__item">寿比南山</span>
+          <span class="marquee__item">吃嘛嘛香</span>
+          <span class="marquee__item">牌运亨通</span>
+          <span class="marquee__item">笑口常开</span>
+          <span class="marquee__item">身体硬朗</span>
+          <span class="marquee__item">天天开心</span>
+          <span class="marquee__item">有人常伴</span>
+          <span class="marquee__item">福如东海</span>
+          <span class="marquee__item">寿比南山</span>
+          <span class="marquee__item">吃嘛嘛香</span>
+          <span class="marquee__item">牌运亨通</span>
+          <span class="marquee__item">笑口常开</span>
+          <span class="marquee__item">身体硬朗</span>
+          <span class="marquee__item">天天开心</span>
+          <span class="marquee__item">有人常伴</span>
+        </div>
+        <div class="marquee__group">
+          <span class="marquee__item">福如东海</span>
+          <span class="marquee__item">寿比南山</span>
+          <span class="marquee__item">吃嘛嘛香</span>
+          <span class="marquee__item">牌运亨通</span>
+          <span class="marquee__item">笑口常开</span>
+          <span class="marquee__item">身体硬朗</span>
+          <span class="marquee__item">天天开心</span>
+          <span class="marquee__item">有人常伴</span>
+          <span class="marquee__item">福如东海</span>
+          <span class="marquee__item">寿比南山</span>
+          <span class="marquee__item">吃嘛嘛香</span>
+          <span class="marquee__item">牌运亨通</span>
+          <span class="marquee__item">笑口常开</span>
+          <span class="marquee__item">身体硬朗</span>
+          <span class="marquee__item">天天开心</span>
+          <span class="marquee__item">有人常伴</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- =====================================================
+         01 · MAHJONG
+         ===================================================== -->
+    <section class="section section--mahjong" id="mahjong" aria-labelledby="mahjong-title">
+      <span class="section__watermark" aria-hidden="true">發</span>
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div class="section-head__no" aria-hidden="true">01</div>
+          <div class="section-head__main">
+            <span class="kicker">好牌在手 · 好运常有</span>
+            <h2 class="section-title" id="mahjong-title">来，<em>摸一张好牌。</em></h2>
+            <p class="section-lead">牌品见人品，好脾气就是好福气。爷爷，今天这桌您坐主位——手气尽管拿去，开心才是头等大奖。</p>
+          </div>
+        </header>
+
+        <div class="table reveal">
+          <div class="table__top">
+            <span><i class="status-dot" aria-hidden="true"></i> 爷爷的专属牌桌</span>
+            <span>今日手气 · <strong>上上签</strong></span>
+          </div>
+
+          <div class="table__body">
+            <div class="wall" aria-hidden="true">
+              <div class="wall__stack">
+                <span class="tile-stack tile-stack--1"></span>
+                <span class="tile-stack tile-stack--2"></span>
+                <span class="tile-stack tile-stack--3"></span>
+                <span class="tile-stack tile-stack--4"></span>
+              </div>
+              <span class="wall__caption">牌墙已码好</span>
+            </div>
+
+            <div class="draw-zone">
+              <button class="active-tile" id="drawTile" type="button" aria-label="摸一张好牌">
+                <span class="active-tile__inner">
+                  <span class="active-tile__side active-tile__back"><span class="back-emblem"><i>福</i></span></span>
+                  <span class="active-tile__side active-tile__front" id="tileFace"></span>
+                </span>
+              </button>
+              <span class="draw-zone__hint" id="drawHint">点牌背，或按下面按钮</span>
+            </div>
+
+            <div class="wish-panel" id="wishPanel">
+              <div class="wish-panel__content" id="wishContent" aria-live="polite">
+                <p class="wish-panel__meta" id="wishMeta">寿星专属 · 第一张</p>
+                <h3 class="wish-panel__title" id="wishTitle">好牌，马上就来。</h3>
+                <p class="wish-panel__text" id="wishText">寿星的手气，当然要亲手摸出来。点一下牌背，看看今天是什么好兆头。</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="table__controls">
+            <button class="btn btn--gold" id="drawBtn" type="button">摸一张好牌 <span aria-hidden="true">✦</span></button>
+            <div class="draw-progress" aria-hidden="true">
+              <div class="draw-dots" id="drawDots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <span class="draw-count" id="drawCount">0 / 8</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         02 · CIGARETTE
+         ===================================================== -->
+    <section class="section section--smoke" id="cigarette" aria-labelledby="smoke-title">
+      <div class="wrap">
+        <header class="section-head reveal">
+          <div class="section-head__no" aria-hidden="true">02</div>
+          <div class="section-head__main">
+            <span class="kicker">好烟在手 · 自在神仙</span>
+            <h2 class="section-title" id="smoke-title">这一口，<em>慢慢来。</em></h2>
+            <p class="section-lead">知道您喜欢饭后点一根，今天不劝，只给您点上。咱们悄悄约好：烟短一点，陪伴长一点；偶尔来一口，天天好心情。</p>
+          </div>
+        </header>
+
+        <div class="smoke-card reveal">
+          <div class="smoke-card__copy">
+            <p class="smoke-card__eyebrow">给爷爷点根烟</p>
+            <h3>您舒坦，<br>我们就开心。</h3>
+            <p class="smoke-card__body">知道您爱这一口。今天不劝，只给您点上。<br>往后的日子，烟短一点，陪伴长一点。</p>
+            <p class="smoke-card__status" id="smokeStatus" aria-live="polite">还没点呢。点一下，给老爷子安排上。</p>
+            <div class="smoke-card__actions">
+              <button class="btn btn--gold" id="smokeBtn" type="button">给爷爷点上</button>
+              <span class="puff-count" id="puffCount" aria-hidden="true">0 / 5 口</span>
+            </div>
+          </div>
+
+          <div class="smoke-card__stage" aria-hidden="true">
+            <div class="smoke-card__stamp">少抽一点<br>多陪我们<br>很多年</div>
+            <div class="smoke-art" id="smokeArt" style="--ember-x:82.74%;--ember-y:62.7%;">
+              <div class="smoke-layer" id="smokeLayer">
+                <div class="smoke-wisp">
+                  <svg viewBox="0 0 80 180">
+                    <path d="M45 176 C 12 151, 71 130, 42 104 C 15 80, 65 57, 38 31 C 27 19, 39 8, 42 0"/>
+                    <path d="M51 174 C 25 154, 79 134, 56 111 C 30 87, 77 63, 56 42 C 46 30, 56 18, 53 8"/>
+                  </svg>
+                </div>
+              </div>
+
+              <svg class="cigarette" viewBox="0 0 460 330" role="presentation">
+                <defs>
+                  <linearGradient id="cigFilter" x1="0" y1="0" x2="1" y2="0">
+                    <stop offset="0" stop-color="#c6954d"/>
+                    <stop offset=".42" stop-color="#f0d18a"/>
+                    <stop offset="1" stop-color="#bd893f"/>
+                  </linearGradient>
+                  <linearGradient id="cigPaperGrad" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0" stop-color="#fffaf0"/>
+                    <stop offset=".55" stop-color="#f6e9d0"/>
+                    <stop offset="1" stop-color="#d9c198"/>
+                  </linearGradient>
+                  <linearGradient id="ashtrayGold" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#ffe8ae"/>
+                    <stop offset=".32" stop-color="#d5a14d"/>
+                    <stop offset=".68" stop-color="#f7d88c"/>
+                    <stop offset="1" stop-color="#9b6b2b"/>
+                  </linearGradient>
+                  <radialGradient id="ashtrayInside" cx=".5" cy=".32" r=".82">
+                    <stop offset="0" stop-color="#6a2c22"/>
+                    <stop offset=".55" stop-color="#351211"/>
+                    <stop offset="1" stop-color="#200909"/>
+                  </radialGradient>
+                  <filter id="cigBlur" x="-40%" y="-100%" width="180%" height="300%">
+                    <feGaussianBlur stdDeviation="9"/>
+                  </filter>
+                  <filter id="emberBlur" x="-200%" y="-100%" width="500%" height="300%">
+                    <feGaussianBlur stdDeviation="8"/>
+                  </filter>
+                </defs>
+
+                <ellipse cx="232" cy="287" rx="166" ry="23" fill="#190303" opacity=".6" filter="url(#cigBlur)"/>
+                <ellipse cx="232" cy="243" rx="151" ry="45" fill="url(#ashtrayGold)"/>
+                <ellipse cx="232" cy="238" rx="151" ry="42" fill="#e8b862"/>
+                <ellipse cx="232" cy="236" rx="128" ry="32" fill="url(#ashtrayInside)"/>
+                <path d="M119 228 C162 258 303 258 345 228" fill="none" stroke="#ffe5ab" stroke-width="2" opacity=".72"/>
+                <path d="M122 218 C165 244 299 244 342 218" fill="none" stroke="#602112" stroke-width="2" opacity=".45"/>
+
+                <g transform="rotate(-8 230 220)">
+                  <rect x="84" y="241" width="300" height="14" rx="7" fill="#130303" opacity=".48" filter="url(#cigBlur)"/>
+                  <rect x="74" y="213" width="76" height="30" rx="4" fill="url(#cigFilter)" stroke="#a6793c" stroke-width="1"/>
+                  <path d="M98 214 V242 M116 214 V242" stroke="#96642f" stroke-width="1.4" opacity=".55"/>
+                  <rect id="cigPaper" x="150" y="213" width="232" height="30" rx="3" fill="url(#cigPaperGrad)"/>
+                  <rect id="cigShine" x="150" y="216" width="232" height="5" rx="2.5" fill="#ffffff" opacity=".48"/>
+                  <rect id="cigLine" x="150" y="239" width="232" height="2" fill="#aa8b57" opacity=".52"/>
+                  <path d="M365 215 q6 -3 12 0 M368 241 q5 3 10 0" fill="none" stroke="#6b5c45" stroke-width="1.4" opacity=".58"/>
+                  <g id="cigEmbers">
+                    <circle id="cigGlow" cx="381" cy="228" r="25" fill="#ff8a2a" opacity=".5" filter="url(#emberBlur)"/>
+                    <ellipse id="cigEmber" cx="381" cy="228" rx="6" ry="15" fill="#ff9b30"/>
+                    <ellipse id="cigCore" cx="380" cy="228" rx="2.4" ry="10" fill="#ffe4a2"/>
+                  </g>
+                  <g id="cigAsh">
+                    <ellipse cx="381" cy="228" rx="5.4" ry="15" fill="#776d62"/>
+                    <circle cx="379" cy="221" r="2" fill="#3d3732" opacity=".7"/>
+                    <circle cx="382" cy="232" r="2.6" fill="#9b9184" opacity=".6"/>
+                    <circle cx="380" cy="238" r="1.5" fill="#3d3732" opacity=".6"/>
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         03 · WISH + CAKE
+         ===================================================== -->
+    <section class="section section--wish" id="wish" aria-labelledby="wish-title">
+      <div class="wrap">
+        <header class="section-head section-head--light reveal">
+          <div class="section-head__no" aria-hidden="true">03</div>
+          <div class="section-head__main">
+            <span class="kicker">压轴节目 · 许个愿</span>
+            <h2 class="section-title" id="wish-title">来，<em>吹蜡烛。</em></h2>
+            <p class="section-lead">把烦恼交给清风，把愿望留给蜡烛。闭上眼睛，慢慢许——往后的每一年，都要这样热热闹闹、亮亮堂堂。</p>
+          </div>
+        </header>
+
+        <div class="wish-stage reveal" id="wishStage">
+          <div class="cake-wrap">
+            <svg class="cake" id="cake" viewBox="0 0 620 560" role="img" aria-labelledby="cakeTitle cakeDesc">
+              <title id="cakeTitle">给爷爷的生日蛋糕</title>
+              <desc id="cakeDesc">一座双层奶油生日蛋糕，点缀着麻将牌、金色糖珠和三根点燃的蜡烛。</desc>
+              <defs>
+                <radialGradient id="cakeHalo" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#f6d288" stop-opacity=".36"/>
+                  <stop offset=".56" stop-color="#e2b45c" stop-opacity=".12"/>
+                  <stop offset="1" stop-color="#e2b45c" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="cakeCream" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#fff8e6"/>
+                  <stop offset=".58" stop-color="#f6e8c8"/>
+                  <stop offset="1" stop-color="#e4c995"/>
+                </linearGradient>
+                <linearGradient id="cakeTop" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#fffdf3"/>
+                  <stop offset="1" stop-color="#f8e9c8"/>
+                </linearGradient>
+                <linearGradient id="cakePlate" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#f7df9f"/>
+                  <stop offset=".55" stop-color="#d5a453"/>
+                  <stop offset="1" stop-color="#a87833"/>
+                </linearGradient>
+                <linearGradient id="cakeJade" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#2b8167"/>
+                  <stop offset="1" stop-color="#0c4939"/>
+                </linearGradient>
+                <linearGradient id="flameOuter" x1="0" y1="1" x2="0" y2="0">
+                  <stop offset="0" stop-color="#ff8d22"/>
+                  <stop offset=".6" stop-color="#ffd360"/>
+                  <stop offset="1" stop-color="#fff3ae"/>
+                </linearGradient>
+                <linearGradient id="flameInner" x1="0" y1="1" x2="0" y2="0">
+                  <stop offset="0" stop-color="#fff3b4"/>
+                  <stop offset="1" stop-color="#ffffff"/>
+                </linearGradient>
+                <radialGradient id="flameHalo" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#ffe7a2" stop-opacity=".72"/>
+                  <stop offset="1" stop-color="#ffc75d" stop-opacity="0"/>
+                </radialGradient>
+                <filter id="cakeShadow" x="-30%" y="-30%" width="160%" height="170%">
+                  <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#031c16" flood-opacity=".48"/>
+                </filter>
+                <filter id="cakeBlur" x="-30%" y="-150%" width="160%" height="400%">
+                  <feGaussianBlur stdDeviation="10"/>
+                </filter>
+              </defs>
+
+              <!-- Halo -->
+              <circle cx="306" cy="282" r="242" fill="url(#cakeHalo)"/>
+              <circle cx="306" cy="282" r="225" fill="none" stroke="#f3d38d" stroke-opacity=".24" stroke-width="1.2" stroke-dasharray="3 11"/>
+              <circle cx="306" cy="282" r="202" fill="none" stroke="#f3d38d" stroke-opacity=".11"/>
+
+              <!-- Floor + plate -->
+              <ellipse cx="310" cy="506" rx="218" ry="26" fill="#01120e" opacity=".65" filter="url(#cakeBlur)"/>
+              <g filter="url(#cakeShadow)">
+                <ellipse cx="310" cy="476" rx="242" ry="43" fill="#a6732c"/>
+                <ellipse cx="310" cy="464" rx="242" ry="42" fill="url(#cakePlate)" stroke="#ffe5a0" stroke-opacity=".55" stroke-width="2"/>
+                <ellipse cx="310" cy="461" rx="219" ry="33" fill="#f6e5bd"/>
+
+                <!-- Bottom tier -->
+                <rect x="158" y="330" width="304" height="134" rx="30" fill="url(#cakeCream)"/>
+                <path d="M174 450 H446" stroke="#d4ad6d" stroke-opacity=".5" stroke-width="1.5" stroke-linecap="round"/>
+                <ellipse cx="310" cy="330" rx="152" ry="35" fill="url(#cakeTop)"/>
+
+                <!-- Bottom tier jade piping -->
+                <g fill="url(#cakeJade)">
+                  <circle cx="170" cy="349" r="11"/>
+                  <circle cx="198" cy="360" r="11"/>
+                  <circle cx="226" cy="360" r="11"/>
+                  <circle cx="254" cy="369" r="11"/>
+                  <circle cx="282" cy="370" r="11"/>
+                  <circle cx="310" cy="371" r="11"/>
+                  <circle cx="338" cy="370" r="11"/>
+                  <circle cx="366" cy="369" r="11"/>
+                  <circle cx="394" cy="360" r="11"/>
+                  <circle cx="422" cy="360" r="11"/>
+                  <circle cx="450" cy="349" r="11"/>
+                </g>
+
+                <!-- Bottom tier gold beads -->
+                <g fill="#e7b957">
+                  <circle cx="183" cy="372" r="3.2"/>
+                  <circle cx="213" cy="382" r="3.2"/>
+                  <circle cx="241" cy="389" r="3.2"/>
+                  <circle cx="269" cy="393" r="3.2"/>
+                  <circle cx="297" cy="395" r="3.2"/>
+                  <circle cx="323" cy="395" r="3.2"/>
+                  <circle cx="351" cy="393" r="3.2"/>
+                  <circle cx="379" cy="389" r="3.2"/>
+                  <circle cx="407" cy="382" r="3.2"/>
+                  <circle cx="437" cy="372" r="3.2"/>
+                </g>
+
+                <!-- Bottom tier Fu medallion -->
+                <circle cx="310" cy="411" r="34" fill="#9d2b22" stroke="#f1cf82" stroke-width="2.5"/>
+                <circle cx="310" cy="411" r="28" fill="none" stroke="#f6d995" stroke-width="1" stroke-dasharray="2 5" opacity=".85"/>
+                <text x="310" y="426" text-anchor="middle" fill="#f9e3b4" font-family="STKaiti,KaiTi,serif" font-size="41" font-weight="700">福</text>
+                <path d="M223 411 H263 M357 411 H397" stroke="#ddb25e" stroke-width="1.6" stroke-linecap="round" opacity=".85"/>
+                <path d="M267 411 l5 -5 5 5 -5 5 z M348 411 l5 -5 5 5 -5 5 z" fill="#ddb25e" opacity=".9"/>
+
+                <!-- Tiny mahjong tiles tucked beside the top tier -->
+                <g transform="rotate(-12 198 322)">
+                  <rect x="174" y="280" width="45" height="61" rx="7" fill="#b18c57" opacity=".65"/>
+                  <rect x="172" y="278" width="45" height="61" rx="7" fill="#c9a66c" stroke="#9a7644" stroke-width="2"/>
+                  <rect x="176" y="281" width="37" height="53" rx="5" fill="#fff7e2" stroke="#c6a36b"/>
+                  <text x="194.5" y="319" text-anchor="middle" fill="#1a6b52" font-family="STKaiti,KaiTi,serif" font-size="30" font-weight="700">發</text>
+                </g>
+                <g transform="rotate(11 421 325)">
+                  <rect x="400" y="281" width="45" height="61" rx="7" fill="#b18c57" opacity=".65"/>
+                  <rect x="398" y="279" width="45" height="61" rx="7" fill="#c9a66c" stroke="#9a7644" stroke-width="2"/>
+                  <rect x="402" y="282" width="37" height="53" rx="5" fill="#fff7e2" stroke="#c6a36b"/>
+                  <text x="420.5" y="320" text-anchor="middle" fill="#ad352b" font-family="STKaiti,KaiTi,serif" font-size="30" font-weight="700">中</text>
+                </g>
+
+                <!-- Top tier -->
+                <rect x="224" y="245" width="172" height="113" rx="25" fill="url(#cakeCream)"/>
+                <ellipse cx="310" cy="245" rx="86" ry="22" fill="url(#cakeTop)"/>
+                <g fill="url(#cakeJade)">
+                  <circle cx="238" cy="259" r="9"/>
+                  <circle cx="256" cy="264" r="9"/>
+                  <circle cx="274" cy="267" r="9"/>
+                  <circle cx="292" cy="268.5" r="9"/>
+                  <circle cx="310" cy="269" r="9"/>
+                  <circle cx="328" cy="268.5" r="9"/>
+                  <circle cx="346" cy="267" r="9"/>
+                  <circle cx="364" cy="264" r="9"/>
+                  <circle cx="382" cy="259" r="9"/>
+                </g>
+                <g fill="#edc36c">
+                  <circle cx="248" cy="280" r="2.6"/>
+                  <circle cx="268" cy="283.5" r="2.6"/>
+                  <circle cx="289" cy="285.8" r="2.6"/>
+                  <circle cx="310" cy="286.5" r="2.6"/>
+                  <circle cx="331" cy="285.8" r="2.6"/>
+                  <circle cx="352" cy="283.5" r="2.6"/>
+                  <circle cx="372" cy="280" r="2.6"/>
+                </g>
+                <circle cx="310" cy="306" r="25" fill="#f9e8c0" stroke="#a43128" stroke-width="2.2"/>
+                <circle cx="310" cy="306" r="19" fill="none" stroke="#a43128" stroke-opacity=".45" stroke-width="1"/>
+                <text x="310" y="317" text-anchor="middle" fill="#9e2c23" font-family="STKaiti,KaiTi,serif" font-size="31" font-weight="700">壽</text>
+
+                <!-- Gold pearls on the plate -->
+                <g fill="#f5d17d">
+                  <circle cx="112" cy="454" r="4"/>
+                  <circle cx="141" cy="466" r="3"/>
+                  <circle cx="480" cy="454" r="4"/>
+                  <circle cx="451" cy="466" r="3"/>
+                  <circle cx="510" cy="442" r="2.5"/>
+                  <circle cx="83" cy="442" r="2.5"/>
+                </g>
+              </g>
+
+              <!-- Left candle -->
+              <g>
+                <ellipse cx="278" cy="246" rx="11" ry="4" fill="#053026" opacity=".28"/>
+                <rect x="270" y="164" width="16" height="84" rx="5" fill="#ad3a30"/>
+                <path d="M270 178 H286 M270 198 H286 M270 218 H286 M270 238 H286" stroke="#f6d8a2" stroke-opacity=".8" stroke-width="3"/>
+                <line x1="278" y1="164" x2="278" y2="153" stroke="#3b291d" stroke-width="2.2" stroke-linecap="round"/>
+                <ellipse class="flame-glow" cx="278" cy="133" rx="33" ry="39" fill="url(#flameHalo)"/>
+                <g class="flame flame--1">
+                  <path d="M278 153 C265 139 268 122 278 104 C288 122 291 139 278 153 Z" fill="url(#flameOuter)"/>
+                  <path d="M278 149 C272 139 274 130 278 121 C282 130 284 139 278 149 Z" fill="url(#flameInner)"/>
+                </g>
+                <path class="candle-smoke candle-smoke--1" d="M278 148 C268 134 287 122 278 108 C269 95 287 82 279 68" fill="none" stroke="#fff2d8" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 7"/>
+              </g>
+
+              <!-- Right candle -->
+              <g>
+                <ellipse cx="342" cy="246" rx="11" ry="4" fill="#053026" opacity=".28"/>
+                <rect x="334" y="164" width="16" height="84" rx="5" fill="#1a6752"/>
+                <path d="M334 178 H350 M334 198 H350 M334 218 H350 M334 238 H350" stroke="#f3d99d" stroke-opacity=".8" stroke-width="3"/>
+                <line x1="342" y1="164" x2="342" y2="153" stroke="#3b291d" stroke-width="2.2" stroke-linecap="round"/>
+                <ellipse class="flame-glow" cx="342" cy="133" rx="33" ry="39" fill="url(#flameHalo)"/>
+                <g class="flame flame--3">
+                  <path d="M342 153 C329 139 332 122 342 104 C352 122 355 139 342 153 Z" fill="url(#flameOuter)"/>
+                  <path d="M342 149 C336 139 338 130 342 121 C346 130 348 139 342 149 Z" fill="url(#flameInner)"/>
+                </g>
+                <path class="candle-smoke candle-smoke--3" d="M342 148 C332 134 351 122 342 108 C333 95 351 82 343 68" fill="none" stroke="#fff2d8" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 7"/>
+              </g>
+
+              <!-- Center candle -->
+              <g>
+                <ellipse cx="310" cy="246" rx="11" ry="4" fill="#053026" opacity=".28"/>
+                <rect x="302" y="150" width="16" height="98" rx="5" fill="#dfae55"/>
+                <path d="M302 165 H318 M302 185 H318 M302 205 H318 M302 225 H318 M302 242 H318" stroke="#fff0c5" stroke-opacity=".82" stroke-width="3"/>
+                <line x1="310" y1="150" x2="310" y2="139" stroke="#3b291d" stroke-width="2.2" stroke-linecap="round"/>
+                <ellipse class="flame-glow" cx="310" cy="115" rx="42" ry="48" fill="url(#flameHalo)"/>
+                <g class="flame flame--2">
+                  <path d="M310 139 C295 123 298 103 310 84 C322 103 325 123 310 139 Z" fill="url(#flameOuter)"/>
+                  <path d="M310 134 C303 123 305 113 310 103 C315 113 317 123 310 134 Z" fill="url(#flameInner)"/>
+                </g>
+                <path class="candle-smoke candle-smoke--2" d="M310 134 C299 118 321 105 310 89 C299 74 320 59 311 43" fill="none" stroke="#fff2d8" stroke-width="3" stroke-linecap="round" stroke-dasharray="10 7"/>
+              </g>
+
+              <!-- Little golden sparkles -->
+              <g fill="#f4d27d">
+                <path class="cake-spark" d="M146 153 l4 10 10 4 -10 4 -4 10 -4 -10 -10 -4 10 -4 z"/>
+                <path class="cake-spark cake-spark--2" d="M471 156 l3 8 8 3 -8 3 -3 8 -3 -8 -8 -3 8 -3 z"/>
+                <path class="cake-spark cake-spark--3" d="M467 265 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5 z"/>
+                <circle cx="136" cy="222" r="3.5"/>
+                <circle cx="484" cy="212" r="2.6"/>
+                <circle cx="158" cy="112" r="2.2"/>
+                <circle cx="452" cy="93" r="2.8"/>
+              </g>
+            </svg>
+          </div>
+
+          <div class="wish-stage__panel">
+            <p class="wish-stage__eyebrow" id="wishEyebrow">寿星请许愿</p>
+            <h3>愿每一个明天，<br>都有好滋味。</h3>
+            <p class="wish-stage__message" id="wishMessage" aria-live="polite">把烦恼交给清风，把愿望留给蜡烛。准备好了，就吹灭它。</p>
+            <button class="btn btn--gold" id="blowBtn" type="button">呼——吹蜡烛</button>
+            <div class="wish-tags" id="wishTags" aria-hidden="true">
+              <span>身体硬朗</span>
+              <span>吃嘛嘛香</span>
+              <span>牌运亨通</span>
+              <span>笑口常开</span>
+              <span>有人常伴</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         LETTER
+         ===================================================== -->
+    <section class="section section--letter" id="letter" aria-labelledby="letter-title">
+      <div class="wrap letter-wrap">
+        <div class="letter-side reveal">
+          <span class="kicker">写在最后 · 一封家书</span>
+          <h2 class="letter-side__title" id="letter-title">纸短情长，<br>都写在这封信里。</h2>
+          <p>不必念给我们听，<br>只要您知道——<br>我们一直爱着您。</p>
+          <div class="letter-side__seal" aria-hidden="true">岁岁<br>安康</div>
+        </div>
+
+        <article class="letter reveal" aria-label="写给爷爷的信">
+          <div class="letter__head">
+            <span class="letter__to">致 · 我们家最帅的老头</span>
+            <span class="letter__date">2027.01.07</span>
+          </div>
+          <h3>亲爱的爷爷：</h3>
+          <p>生日快乐！</p>
+          <p>小时候，是您把最好的留给我们；如今，换我们把<span class="nowrap">最热闹</span>的日子留给您。</p>
+          <p>愿您胃口好、睡眠好、腿脚好、心情好；麻将<span class="nowrap">把把自摸</span>，日子天天红火。</p>
+          <p>烟可以偶尔抽一口，但更想您<span class="nowrap">健健康康</span>，陪我们<span class="nowrap">一年又一年</span>。</p>
+          <p>2027 年 1 月 7 日，记得开心——<strong>不止今天。</strong></p>
+          <div class="letter__sign">
+            <span>爱您的全家人</span>
+            <span>2027.01.07</span>
+          </div>
+          <div class="letter__stamp" aria-hidden="true"><span>福</span><small>寿安康</small></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <span class="site-footer__brand"><span class="brand__seal" aria-hidden="true">爷</span> 爷爷的快乐局</span>
+      <div class="site-footer__meta">
+        <p>2027.01.07 · 星期四 · 丙午年冬月三十</p>
+        <p>本局不收台费，只收笑容。<span class="site-footer__heart" aria-hidden="true"> ♥</span> 爱您的全家人</p>
+      </div>
+      <a class="site-footer__top" href="#top">回到开头 <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <canvas id="confetti" aria-hidden="true"></canvas>
+  <script>
+(() => {
+  'use strict';
+
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+  const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+  let reduceMotion = motionQuery.matches;
+  const wait = (ms) => new Promise((resolve) => window.setTimeout(resolve, ms));
+
+  if (typeof motionQuery.addEventListener === 'function') {
+    motionQuery.addEventListener('change', (event) => {
+      reduceMotion = event.matches;
+    });
+  }
+
+  /* ---------------------------------------------------------
+     Navigation tint + scroll reveal
+     --------------------------------------------------------- */
+  const nav = $('#siteNav');
+  const syncNav = () => {
+    nav.classList.toggle('is-scrolled', window.scrollY > 24);
+  };
+  syncNav();
+  window.addEventListener('scroll', syncNav, { passive: true });
+
+  const revealItems = $$('.reveal');
+  if ('IntersectionObserver' in window) {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -6% 0px' });
+    revealItems.forEach((item) => revealObserver.observe(item));
+  } else {
+    revealItems.forEach((item) => item.classList.add('is-visible'));
+  }
+
+  /* ---------------------------------------------------------
+     Countdown · 2027-01-07 (Asia/Shanghai)
+     --------------------------------------------------------- */
+  const countdown = $('#countdown');
+  const countdownLabel = $('#countdownLabel');
+  const countdownNum = $('#countdownNum');
+  const countdownUnit = $('#countdownUnit');
+  const TARGET_KEY = '2027-01-07';
+  const TARGET_START = Date.UTC(2027, 0, 6, 16, 0, 0); // 2027-01-07 00:00 at UTC+8
+  const dayFormatter = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Asia/Shanghai',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit'
+  });
+
+  function dayKeyInShanghai(date) {
+    const parts = dayFormatter.formatToParts(date);
+    const map = {};
+    parts.forEach((part) => { map[part.type] = part.value; });
+    return `${map.year}-${map.month}-${map.day}`;
+  }
+
+  function updateCountdown() {
+    const now = new Date();
+    const today = dayKeyInShanghai(now);
+    countdown.classList.remove('is-today', 'is-after');
+
+    if (today === TARGET_KEY) {
+      countdown.classList.add('is-today');
+      countdownLabel.textContent = '今天就是';
+      countdownNum.textContent = '好日子';
+      countdownUnit.textContent = '';
+      countdown.setAttribute('aria-label', '今天就是爷爷的生日，好日子');
+      return;
+    }
+
+    if (now.getTime() < TARGET_START) {
+      const days = Math.max(1, Math.ceil((TARGET_START - now.getTime()) / 86400000));
+      countdownLabel.textContent = '距离好日子还有';
+      countdownNum.textContent = String(days);
+      countdownUnit.textContent = '天';
+      countdown.setAttribute('aria-label', `距离 2027 年 1 月 7 日还有 ${days} 天`);
+      return;
+    }
+
+    countdown.classList.add('is-after');
+    countdownLabel.textContent = '';
+    countdownNum.textContent = '生日快乐 · 不止今天';
+    countdownUnit.textContent = '';
+    countdown.setAttribute('aria-label', '爷爷生日快乐，不止今天');
+  }
+
+  updateCountdown();
+  window.setInterval(updateCountdown, 60000);
+
+  /* ---------------------------------------------------------
+     Sound · a tiny, dependency-free music box
+     --------------------------------------------------------- */
+  let audioCtx = null;
+  let musicOn = false;
+  let musicBus = null;
+  let musicTimer = 0;
+  let musicGeneration = 0;
+  const BEAT = 60 / 138; // gentle 3/4 waltz
+  const MELODY = [
+    // Happy birthday to you
+    [67, 0, 0.62], [67, 0.5, 0.62], [69, 1, 1], [67, 2, 1], [72, 3, 1], [71, 4, 2],
+    // Happy birthday to you
+    [67, 6, 0.62], [67, 6.5, 0.62], [69, 7, 1], [67, 8, 1], [74, 9, 1], [72, 10, 2],
+    // Happy birthday, dear Grandpa
+    [67, 12, 0.62], [67, 12.5, 0.62], [79, 13, 1], [76, 14, 1], [72, 15, 1], [71, 16, 1], [69, 17, 2],
+    // Happy birthday to you
+    [77, 19, 0.62], [77, 19.5, 0.62], [76, 20, 1], [72, 21, 1], [74, 22, 1], [72, 23, 2]
+  ];
+  const LOOP_BEATS = 26;
+
+  function midiToFreq(midi) {
+    return 440 * Math.pow(2, (midi - 69) / 12);
+  }
+
+  function scheduleNote(midi, when, beats, volume, bus, ring) {
+    if (!audioCtx || !bus) return;
+    const freq = midiToFreq(midi);
+    const duration = Math.max(0.34, beats * BEAT * (ring || 1.7));
+    const fundamental = audioCtx.createOscillator();
+    const overtone = audioCtx.createOscillator();
+    const overtoneGain = audioCtx.createGain();
+    const envelope = audioCtx.createGain();
+
+    fundamental.type = 'sine';
+    fundamental.frequency.setValueAtTime(freq, when);
+    overtone.type = 'sine';
+    overtone.frequency.setValueAtTime(freq * 2.004, when);
+    overtoneGain.gain.value = 0.2;
+    envelope.gain.setValueAtTime(0.0001, when);
+    envelope.gain.exponentialRampToValueAtTime(Math.max(0.0002, 0.16 * volume), when + 0.014);
+    envelope.gain.exponentialRampToValueAtTime(0.0001, when + duration);
+
+    fundamental.connect(envelope);
+    overtone.connect(overtoneGain);
+    overtoneGain.connect(envelope);
+    envelope.connect(bus);
+    fundamental.start(when);
+    overtone.start(when);
+    fundamental.stop(when + duration + 0.06);
+    overtone.stop(when + duration + 0.06);
+  }
+
+  function scheduleMusic(generation) {
+    if (!musicOn || generation !== musicGeneration || !audioCtx || !musicBus) return;
+    const start = audioCtx.currentTime + 0.1;
+    MELODY.forEach(([midi, beat, beats]) => {
+      scheduleNote(midi, start + beat * BEAT, beats, 1, musicBus, 2.05);
+    });
+    // A few quiet lower notes add a little warmth to the music box.
+    [[60, 1], [55, 4], [55, 7], [60, 10], [60, 13], [55, 16], [60, 19], [55, 22]].forEach(([midi, beat]) => {
+      scheduleNote(midi, start + beat * BEAT, 1.5, 0.3, musicBus, 3.1);
+    });
+    musicTimer = window.setTimeout(
+      () => scheduleMusic(generation),
+      Math.max(500, LOOP_BEATS * BEAT * 1000 - 140)
+    );
+  }
+
+  function playChime(midiNotes) {
+    if (!musicOn || !audioCtx || !musicBus) return;
+    const now = audioCtx.currentTime + 0.025;
+    midiNotes.forEach((midi, index) => {
+      scheduleNote(midi + 12, now + index * 0.085, 0.95, 0.52, musicBus, 3.3);
+    });
+  }
+
+  function updateMusicUI() {
+    $$('[data-music-toggle]').forEach((button) => {
+      button.setAttribute('aria-pressed', String(musicOn));
+      button.setAttribute('aria-label', musicOn ? '暂停生日歌' : '播放生日歌');
+      const label = $('.js-music-label', button);
+      if (!label) return;
+      if (button.classList.contains('nav__sound')) {
+        label.textContent = musicOn ? '暂停一下' : '生日歌';
+      } else {
+        label.textContent = musicOn ? '生日歌播放中 · 暂停' : '听一首生日歌';
+      }
+    });
+  }
+
+  async function toggleMusic() {
+    if (!musicOn) {
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!audioCtx) audioCtx = new AudioContextClass();
+        if (audioCtx.state === 'suspended') await audioCtx.resume();
+        musicGeneration += 1;
+        musicBus = audioCtx.createGain();
+        musicBus.gain.value = 0.72;
+        musicBus.connect(audioCtx.destination);
+        musicOn = true;
+        updateMusicUI();
+        scheduleMusic(musicGeneration);
+      } catch (error) {
+        musicOn = false;
+        musicBus = null;
+        updateMusicUI();
+      }
+      return;
+    }
+
+    musicOn = false;
+    musicGeneration += 1;
+    if (musicTimer) {
+      window.clearTimeout(musicTimer);
+      musicTimer = 0;
+    }
+    const oldBus = musicBus;
+    musicBus = null;
+    if (oldBus && audioCtx) {
+      try {
+        oldBus.gain.cancelScheduledValues(audioCtx.currentTime);
+        oldBus.gain.setTargetAtTime(0, audioCtx.currentTime, 0.05);
+        window.setTimeout(() => {
+          try { oldBus.disconnect(); } catch (error) { /* already gone */ }
+        }, 450);
+      } catch (error) { /* audio context closed */ }
+    }
+    updateMusicUI();
+  }
+
+  $$('[data-music-toggle]').forEach((button) => {
+    button.addEventListener('click', toggleMusic);
+  });
+
+  /* ---------------------------------------------------------
+     01 · Draw a good-luck mahjong tile
+     --------------------------------------------------------- */
+  const luckyTiles = [
+    {
+      kind: 'honor', tone: 'fa', mark: '發', char: '發',
+      title: '發 · 发财',
+      text: '财气到位，烦恼退位。愿您兜里有钱，心里没事，天天都乐呵。'
+    },
+    {
+      kind: 'honor', tone: 'zhong', mark: '中', char: '中',
+      title: '中 · 红中',
+      text: '日子红红火火，身子骨硬硬朗朗。愿您心里有光，笑口常开。'
+    },
+    {
+      kind: 'honor', tone: 'dong', mark: '東', char: '東',
+      title: '東 · 东风',
+      text: '东风得意，顺心顺意。愿您腿脚利索，想去哪儿就去哪儿。'
+    },
+    {
+      kind: 'suit', tone: 'wan', mark: '九', num: '九', suit: '萬',
+      title: '九萬 · 九久安康',
+      text: '九久安康，长长久久。愿福气常在，好日子一望不到头。'
+    },
+    {
+      kind: 'honor', tone: 'bai', mark: '白', char: '白',
+      title: '白板 · 烦恼清零',
+      text: '烦恼清零，一身轻松。愿您吃得香、睡得稳，心里亮堂堂。'
+    },
+    {
+      kind: 'suit', tone: 'tiao', mark: '一', num: '一', suit: '條',
+      title: '一條 · 一顺百顺',
+      text: '一顺百顺，事事顺心。愿您每天都有小惊喜，小日子有滋有味。'
+    },
+    {
+      kind: 'dots', tone: 'tong', mark: '七', char: '七',
+      dots: ['red', 'green', 'blue', 'blank', 'red', 'blank', 'blue', 'green', 'red'],
+      title: '七筒 · 七喜临门',
+      text: '七喜临门，吃好睡好。愿您胃口常开，茶香饭香，顿顿有滋味。'
+    },
+    {
+      kind: 'suit', tone: 'wan', mark: '八', num: '八', suit: '萬',
+      title: '八萬 · 八方来福',
+      text: '八方来福，笑口常开。愿您身边总有人陪，热热闹闹，福气满满。'
+    }
+  ];
+
+  function tileFaceMarkup(tile) {
+    const corners = `
+      <span class="tile-face__corner" aria-hidden="true">${tile.mark}</span>
+      <span class="tile-face__corner tile-face__corner--br" aria-hidden="true">${tile.mark}</span>`;
+    let main = '';
+    if (tile.kind === 'honor') {
+      main = `<span class="tile-face__main">${tile.char}</span>`;
+    } else if (tile.kind === 'suit') {
+      main = `<span class="tile-face__main tile-face__main--suit"><span class="tile-face__num">${tile.num}</span><span class="tile-face__suit-char">${tile.suit}</span></span>`;
+    } else {
+      main = `<span class="tile-face__dots">${tile.dots.map((color) => `<span class="tile-dot tile-dot--${color}"></span>`).join('')}</span>`;
+    }
+    return `<span class="tile-face tile-face--${tile.tone} tile-face--${tile.kind}">${corners}${main}</span>`;
+  }
+
+  const activeTile = $('#drawTile');
+  const tileFace = $('#tileFace');
+  const drawBtn = $('#drawBtn');
+  const drawDots = $$('#drawDots i');
+  const drawCount = $('#drawCount');
+  const drawHint = $('#drawHint');
+  const wishPanel = $('#wishPanel');
+  const wishMeta = $('#wishMeta');
+  const wishTitle = $('#wishTitle');
+  const wishText = $('#wishText');
+  let currentTile = -1;
+  let round = 1;
+  let drawing = false;
+
+  function syncDrawControls() {
+    const last = currentTile === luckyTiles.length - 1;
+    drawDots.forEach((dot, index) => {
+      dot.classList.toggle('is-on', index <= currentTile);
+    });
+    drawCount.textContent = `${currentTile < 0 ? 0 : currentTile + 1} / ${luckyTiles.length}`;
+
+    if (currentTile < 0) {
+      drawBtn.innerHTML = '摸一张好牌 <span aria-hidden="true">✦</span>';
+      drawHint.textContent = '点牌背，或按下面按钮';
+      activeTile.setAttribute('aria-label', '摸一张好牌');
+    } else if (last) {
+      drawBtn.innerHTML = '八张到手 · 再洗一轮 <span aria-hidden="true">↻</span>';
+      drawHint.textContent = '八张好运牌，全部到手！';
+      activeTile.setAttribute('aria-label', `${luckyTiles[currentTile].title}。再摸一次，重新洗牌`);
+    } else {
+      drawBtn.innerHTML = '再摸一张 <span aria-hidden="true">✦</span>';
+      drawHint.textContent = '再摸一张，好彩头不断';
+      activeTile.setAttribute('aria-label', `${luckyTiles[currentTile].title}。再点一下，摸下一张好牌`);
+    }
+  }
+
+  async function drawNext() {
+    if (drawing) return;
+    drawing = true;
+    activeTile.classList.add('is-drawing');
+    drawBtn.classList.add('is-drawing');
+    activeTile.setAttribute('aria-busy', 'true');
+    drawBtn.setAttribute('aria-busy', 'true');
+    drawBtn.textContent = '正在摸牌…';
+
+    try {
+      if (currentTile >= 0) {
+        activeTile.classList.remove('is-revealed');
+        await wait(reduceMotion ? 0 : 380);
+      }
+
+      if (currentTile >= luckyTiles.length - 1) {
+        currentTile = -1;
+        round += 1;
+      }
+      currentTile += 1;
+      const tile = luckyTiles[currentTile];
+
+      tileFace.innerHTML = tileFaceMarkup(tile);
+      wishMeta.textContent = `${round > 1 ? `第 ${round} 轮 · ` : ''}第 ${currentTile + 1} 张 · 上上签`;
+      wishTitle.textContent = tile.title;
+      wishText.textContent = tile.text;
+      wishPanel.classList.remove('is-fresh');
+      void wishPanel.offsetWidth;
+      wishPanel.classList.add('is-fresh');
+      drawDots.forEach((dot, index) => dot.classList.toggle('is-on', index <= currentTile));
+      drawCount.textContent = `${currentTile + 1} / ${luckyTiles.length}`;
+
+      await wait(reduceMotion ? 0 : 25);
+      activeTile.classList.add('is-revealed');
+      activeTile.setAttribute('aria-label', `${tile.title}。${currentTile === luckyTiles.length - 1 ? '再摸一次，重新洗牌' : '再点一下，摸下一张好牌'}`);
+      playChime([72, 76, 79, 84]);
+      await wait(reduceMotion ? 0 : 670);
+      syncDrawControls();
+    } finally {
+      drawing = false;
+      activeTile.classList.remove('is-drawing');
+      drawBtn.classList.remove('is-drawing');
+      activeTile.removeAttribute('aria-busy');
+      drawBtn.removeAttribute('aria-busy');
+    }
+  }
+
+  drawBtn.addEventListener('click', drawNext);
+  activeTile.addEventListener('click', drawNext);
+  syncDrawControls();
+
+  /* ---------------------------------------------------------
+     02 · Light a cigarette, one unhurried puff at a time
+     --------------------------------------------------------- */
+  const MAX_PUFFS = 5;
+  const BURN_STEP = 33;
+  const PUFF_LINES = [
+    '第一口：舒坦。',
+    '第二口：真香。',
+    '第三口：神仙日子，不过如此。',
+    '第四口：差不多了，留着念想。'
+  ];
+  const smokeArt = $('#smokeArt');
+  const smokeStatus = $('#smokeStatus');
+  const smokeBtn = $('#smokeBtn');
+  const puffCount = $('#puffCount');
+  const smokeLayer = $('#smokeLayer');
+  const cigPaper = $('#cigPaper');
+  const cigShine = $('#cigShine');
+  const cigLine = $('#cigLine');
+  const cigEmber = $('#cigEmber');
+  const cigGlow = $('#cigGlow');
+  const cigCore = $('#cigCore');
+  const cigAsh = $('#cigAsh');
+  let smokeLit = false;
+  let puffs = 0;
+  let smokeFinished = false;
+
+  function renderSmoke() {
+    const burn = Math.min(puffs * BURN_STEP, MAX_PUFFS * BURN_STEP);
+    const paperX = 150;
+    const paperWidth = 232 - burn;
+    [cigPaper, cigShine, cigLine].forEach((node) => {
+      node.setAttribute('x', String(paperX));
+      node.setAttribute('width', String(paperWidth));
+    });
+
+    const emberX = 381 - burn;
+    const localY = 228;
+    cigEmber.setAttribute('cx', String(emberX));
+    cigGlow.setAttribute('cx', String(emberX));
+    cigCore.setAttribute('cx', String(emberX - 1));
+    cigAsh.setAttribute('transform', `translate(${-burn} 0)`);
+
+    // Move the CSS smoke origin along with the glowing tip (rotated by -8deg around 230,220).
+    const rad = -8 * Math.PI / 180;
+    const dx = emberX - 230;
+    const dy = localY - 220;
+    const px = 230 + dx * Math.cos(rad) - dy * Math.sin(rad);
+    const py = 220 + dx * Math.sin(rad) + dy * Math.cos(rad);
+    smokeArt.style.setProperty('--ember-x', `${(px / 460 * 100).toFixed(2)}%`);
+    smokeArt.style.setProperty('--ember-y', `${(py / 330 * 100).toFixed(2)}%`);
+    smokeArt.classList.toggle('is-lit', smokeLit && !smokeFinished);
+    smokeArt.classList.toggle('is-finished', smokeFinished);
+
+    if (smokeFinished) {
+      puffCount.textContent = '这根，抽完了';
+      smokeBtn.textContent = '再点一根';
+    } else if (smokeLit) {
+      puffCount.textContent = puffs === 0 ? '点着了 · 慢慢抽' : `已抽 ${puffs} / ${MAX_PUFFS} 口`;
+      smokeBtn.textContent = puffs === 0 ? '陪爷爷抽一口' : '再陪一口';
+    } else {
+      puffCount.textContent = `0 / ${MAX_PUFFS} 口`;
+      smokeBtn.textContent = '给爷爷点上';
+    }
+  }
+
+  function addSmokePuffs(count) {
+    if (reduceMotion) return;
+    for (let index = 0; index < count; index += 1) {
+      const puff = document.createElement('span');
+      puff.className = 'smoke-puff';
+      const direction = index % 2 === 0 ? 1 : -1;
+      puff.style.setProperty('--drift', `${Math.round(direction * (12 + index * 6))}px`);
+      puff.style.setProperty('--scale', (1.55 + index * 0.16).toFixed(2));
+      puff.style.setProperty('--dur', `${(2.5 + index * 0.14).toFixed(2)}s`);
+      puff.style.setProperty('--delay', `${(index * 0.06).toFixed(2)}s`);
+      smokeLayer.appendChild(puff);
+      window.setTimeout(() => puff.remove(), 4700 + index * 180);
+    }
+  }
+
+  function handleSmoke() {
+    if (smokeFinished) {
+      smokeFinished = false;
+      smokeLit = true;
+      puffs = 0;
+      smokeStatus.textContent = '再给您点上。今天只管舒坦。';
+      addSmokePuffs(5);
+      playChime([72, 76, 79]);
+      renderSmoke();
+      return;
+    }
+
+    if (!smokeLit) {
+      smokeLit = true;
+      puffs = 0;
+      smokeStatus.textContent = '点上了。青烟一缕，自在神仙。';
+      addSmokePuffs(4);
+      playChime([72, 76, 79]);
+      renderSmoke();
+      return;
+    }
+
+    puffs = Math.min(MAX_PUFFS, puffs + 1);
+    addSmokePuffs(8);
+    if (puffs >= MAX_PUFFS) {
+      smokeFinished = true;
+      smokeLit = false;
+      smokeStatus.textContent = '这根抽完啦。往后的日子，茶多一点，烟少一点，陪伴久一点。';
+      playChime([67, 72]);
+    } else {
+      smokeStatus.textContent = PUFF_LINES[puffs - 1];
+      playChime([76]);
+    }
+    renderSmoke();
+  }
+
+  smokeBtn.addEventListener('click', handleSmoke);
+  renderSmoke();
+
+  /* ---------------------------------------------------------
+     03 · Blow out the candles + confetti
+     --------------------------------------------------------- */
+  const wishStage = $('#wishStage');
+  const blowBtn = $('#blowBtn');
+  const wishMessage = $('#wishMessage');
+  const wishEyebrow = $('#wishEyebrow');
+  const cake = $('#cake');
+  const confettiCanvas = $('#confetti');
+  const confettiCtx = confettiCanvas.getContext('2d');
+  const CONFETTI_COLORS = ['#f3c86e', '#f7e3b1', '#c33e32', '#e16b46', '#2c8468', '#8fd0b0', '#fbf0d8'];
+  const WISH_DEFAULT = '把烦恼交给清风，把愿望留给蜡烛。准备好了，就吹灭它。';
+  const WISH_GRANTED = '愿望已收到，烛光变成了满屋子的欢喜。往后的日子，只管健康、开心、热热闹闹。';
+  let candlesBlown = false;
+  let confettiParticles = [];
+  let confettiFrame = 0;
+  let confettiStart = 0;
+  let confettiLast = 0;
+
+  function sizeConfettiCanvas() {
+    const dpr = Math.min(window.devicePixelRatio || 1, 2);
+    confettiCanvas.width = Math.floor(window.innerWidth * dpr);
+    confettiCanvas.height = Math.floor(window.innerHeight * dpr);
+    confettiCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+
+  function stopConfetti() {
+    if (confettiFrame) window.cancelAnimationFrame(confettiFrame);
+    confettiFrame = 0;
+    confettiParticles = [];
+    confettiCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+  }
+
+  function tickConfetti(now) {
+    const elapsed = now - confettiStart;
+    const delta = Math.min(2.4, Math.max(0.2, (now - confettiLast) / 16.667));
+    const life = 4900;
+    confettiLast = now;
+    confettiCtx.clearRect(0, 0, window.innerWidth, window.innerHeight);
+    const fade = elapsed > life * 0.65 ? Math.max(0, 1 - (elapsed - life * 0.65) / (life * 0.35)) : 1;
+
+    confettiParticles.forEach((particle) => {
+      const drag = Math.pow(particle.drag, delta);
+      particle.vx *= drag;
+      particle.vy = particle.vy * drag + particle.gravity * delta;
+      particle.x += particle.vx * delta + Math.sin(particle.wobble + elapsed * 0.006) * 0.45 * delta;
+      particle.y += particle.vy * delta;
+      particle.rotation += particle.spin * delta;
+
+      confettiCtx.save();
+      confettiCtx.translate(particle.x, particle.y);
+      confettiCtx.rotate(particle.rotation);
+      confettiCtx.globalAlpha = fade * particle.alpha;
+      confettiCtx.fillStyle = particle.color;
+      if (particle.shape === 'circle') {
+        confettiCtx.beginPath();
+        confettiCtx.ellipse(0, 0, particle.width * 0.5, particle.height * 0.42, 0, 0, Math.PI * 2);
+        confettiCtx.fill();
+      } else if (particle.shape === 'ribbon') {
+        confettiCtx.beginPath();
+        confettiCtx.moveTo(-particle.width * 0.5, -particle.height * 0.45);
+        confettiCtx.quadraticCurveTo(particle.width * 0.9, 0, -particle.width * 0.5, particle.height * 0.5);
+        confettiCtx.lineWidth = particle.width * 0.36;
+        confettiCtx.strokeStyle = particle.color;
+        confettiCtx.lineCap = 'round';
+        confettiCtx.stroke();
+      } else {
+        confettiCtx.fillRect(-particle.width / 2, -particle.height / 2, particle.width, particle.height);
+      }
+      confettiCtx.restore();
+    });
+
+    if (elapsed < life + 220) {
+      confettiFrame = window.requestAnimationFrame(tickConfetti);
+    } else {
+      stopConfetti();
+    }
+  }
+
+  function launchConfetti() {
+    if (reduceMotion) return;
+    stopConfetti();
+    sizeConfettiCanvas();
+    const rect = cake.getBoundingClientRect();
+    const originX = rect.left + rect.width * 0.5;
+    const originY = rect.top + rect.height * 0.37;
+    const count = window.innerWidth < 600 ? 140 : 230;
+
+    confettiParticles = Array.from({ length: count }, () => {
+      const angle = -Math.PI / 2 + (Math.random() - 0.5) * Math.PI * 1.1;
+      const speed = 6 + Math.random() * 12.5;
+      const shapeRoll = Math.random();
+      return {
+        x: originX + (Math.random() - 0.5) * 36,
+        y: originY + (Math.random() - 0.5) * 20,
+        vx: Math.cos(angle) * speed * 1.15,
+        vy: Math.sin(angle) * speed,
+        gravity: 0.2 + Math.random() * 0.1,
+        drag: 0.988 + Math.random() * 0.004,
+        width: 5 + Math.random() * 7,
+        height: 9 + Math.random() * 12,
+        rotation: Math.random() * Math.PI * 2,
+        spin: (Math.random() - 0.5) * 0.32,
+        wobble: Math.random() * Math.PI * 2,
+        alpha: 0.8 + Math.random() * 0.2,
+        color: CONFETTI_COLORS[Math.floor(Math.random() * CONFETTI_COLORS.length)],
+        shape: shapeRoll < 0.24 ? 'circle' : shapeRoll < 0.48 ? 'ribbon' : 'rect'
+      };
+    });
+    confettiStart = performance.now();
+    confettiLast = confettiStart;
+    confettiFrame = window.requestAnimationFrame(tickConfetti);
+  }
+
+  function setBlown(nextState) {
+    candlesBlown = nextState;
+    wishStage.classList.toggle('is-blown', nextState);
+    blowBtn.textContent = nextState ? '再许一个愿' : '呼——吹蜡烛';
+    wishEyebrow.textContent = nextState ? '愿望已收下' : '寿星请许愿';
+    wishMessage.textContent = nextState ? WISH_GRANTED : WISH_DEFAULT;
+
+    if (nextState) {
+      launchConfetti();
+      playChime([72, 76, 79, 84]);
+    } else {
+      stopConfetti();
+    }
+  }
+
+  blowBtn.addEventListener('click', () => setBlown(!candlesBlown));
+
+  /* A small safety net for audio: never keep music running on a hidden bfcache page. */
+  window.addEventListener('pagehide', () => {
+    if (musicOn) {
+      musicOn = false;
+      musicGeneration += 1;
+      if (musicTimer) window.clearTimeout(musicTimer);
+      musicTimer = 0;
+    }
+  });
+})();
+
+  </script>
+</body>
+</html>
